@@ -6,6 +6,43 @@
  "dataset": [
   {
    "@type": "dcat:Dataset",
+   "identifier": "https://datastock.dev/llc-fees-deadlines/",
+   "title": "LLC filing fees and annual deadlines by state",
+   "description": "What it costs to form and keep a domestic limited liability company (LLC) in each US state and DC: the formation filing fee, annual or biennial report fee and due date, state LLC or franchise taxes, newspaper publication rules, registered agent rules, name reservation fee, late penalties and processing times. Every value links to the secretary of state, business filing office or state tax agency page it came from, with the date it was checked.",
+   "keyword": [
+    "LLC filing fee by state",
+    "LLC annual report fee",
+    "LLC annual report due date",
+    "how much does it cost to form an LLC",
+    "LLC franchise tax",
+    "LLC publication requirement",
+    "registered agent requirement"
+   ],
+   "modified": "2026-12-18",
+   "accrualPeriodicity": "R/P6M",
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Datastock"
+   },
+   "accessLevel": "public",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "spatial": "United States",
+   "landingPage": "https://datastock.dev/llc-fees-deadlines/",
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://datastock.dev/llc-fees-deadlines/data.csv",
+     "mediaType": "text/csv"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://datastock.dev/llc-fees-deadlines/data.json",
+     "mediaType": "application/json"
+    }
+   ]
+  },
+  {
+   "@type": "dcat:Dataset",
    "identifier": "https://datastock.dev/nurse-license-transfer/",
    "title": "Moving a nursing license to another state",
    "description": "Rules for a registered nurse (RN) or practical/vocational nurse (LPN/LVN) licensed in one US state who needs to practice in another: Nurse Licensure Compact status, licensure by endorsement steps, fees, temporary licenses, background checks, processing times, continuing education and military spouse provisions, for all 50 states and DC. Every value links to the state board of nursing page it came from, with the date it was checked.",
@@ -19,6 +56,7 @@
     "military spouse nurse license"
    ],
    "modified": "2026-12-18",
+   "accrualPeriodicity": "R/P3M",
    "publisher": {
     "@type": "org:Organization",
     "name": "Datastock"
