@@ -149,6 +149,42 @@
      "mediaType": "application/json"
     }
    ]
+  },
+  {
+   "@type": "dcat:Dataset",
+   "identifier": "https://datastock.dev/teacher-license-transfer/",
+   "title": "Moving a teaching license to another state",
+   "description": "What a licensed K-12 teacher from one US state needs to teach in another, for all 50 states and DC: Interstate Teacher Mobility Compact status, the out-of-state pathway, required tests and experience exemptions, application fee, fingerprint background check, temporary or provisional certificates, processing time, renewal and military spouse provisions. Every value links to the state education department or educator licensing board page it came from, with the date it was checked.",
+   "keyword": [
+    "teacher license reciprocity",
+    "transfer teaching license to another state",
+    "out-of-state teacher certification",
+    "Interstate Teacher Mobility Compact states",
+    "teaching license by state",
+    "military spouse teacher license"
+   ],
+   "modified": "2026-12-22",
+   "accrualPeriodicity": "R/P12M",
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Datastock"
+   },
+   "accessLevel": "public",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "spatial": "United States",
+   "landingPage": "https://datastock.dev/teacher-license-transfer/",
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://datastock.dev/teacher-license-transfer/data.csv",
+     "mediaType": "text/csv"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://datastock.dev/teacher-license-transfer/data.json",
+     "mediaType": "application/json"
+    }
+   ]
   }
  ]
 }
