@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.datastock/datastock",
+  "title": "Datastock",
+  "description": "Free, read-only US state rules from official sources: license transfers, LLC fees, tax holidays",
+  "version": "1.0.0",
+  "websiteUrl": "https://datastock.dev/mcp/",
+  "repository": {
+    "url": "https://github.com/datastockdev/datastock",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.datastock.dev/mcp"
+    }
+  ]
+}
