@@ -1,0 +1,3412 @@
+{
+ "dataset": "Sales tax holidays by state: dates, items and price caps",
+ "description": "Which US states hold sales tax holidays (tax-free weekends) and when, for all 50 states and DC: whether the state has a statewide sales tax, whether it has a holiday or repealed one, 2027 dates or how the dates are set, 2026 dates, covered items and price caps, other holidays such as ENERGY STAR or Second Amendment weekends, and whether local taxes are waived too. Every value links to the state revenue agency or statute page it came from, with the date it was checked.",
+ "version": "2026-12-22",
+ "last_checked": "2026-12-22",
+ "license": "CC BY 4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "url": "https://datastock.dev/sales-tax-holidays/",
+ "disclaimer": "This is a summary of public state pages, not tax advice. Dates and caps change each year; confirm with the state tax agency before you shop.",
+ "refresh_every_months": 6,
+ "next_check_due": "2027-06-22",
+ "coverage": {
+  "values_total": 510,
+  "values_confirmed": 487,
+  "percent_confirmed": 95.5
+ },
+ "records": [
+  {
+   "id": "AL",
+   "name": "Alabama",
+   "slug": "alabama",
+   "checked_date": "2026-12-18",
+   "summary": "Alabama. Sales tax holiday: yes (Back-to-School and Severe Weather Preparedness). 2027 dates: Back-to-School: begins 12:01 a.m. on the third Friday in July and ends midnight the following Sunday (works out to July 16-18, 2027; not yet published by ADOR). Severe Weather: Feb 26-28, 2027 (published). Items covered: Back-to-School (CPI-adjusted caps): clothing $156 or less per article; computers, software and school computer supplies $1,173 or less per single purchase; textbooks $47 or less per book; school/art supplies and instructional material $78 or less per item.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Alabama Department of Revenue",
+     "source": "https://www.revenue.alabama.gov/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.revenue.alabama.gov/",
+     "source": "https://www.revenue.alabama.gov/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes",
+     "source": "https://www.revenue.alabama.gov/wp-content/uploads/2025/11/2026-Back-to-School-Sales-Tax-Holiday-Fact-Sheet.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (Back-to-School and Severe Weather Preparedness)",
+     "source": "https://www.revenue.alabama.gov/sales-use/sales-tax-holidays/",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Back-to-School: begins 12:01 a.m. on the third Friday in July and ends midnight the following Sunday (works out to July 16-18, 2027; not yet published by ADOR). Severe Weather: Feb 26-28, 2027 (published).",
+     "source": "https://www.revenue.alabama.gov/sales-use/sales-tax-holidays/",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Back-to-School: Friday July 17, 2026 12:01 a.m. through Sunday July 19, 2026 midnight.",
+     "source": "https://www.revenue.alabama.gov/wp-content/uploads/2025/11/2026-Back-to-School-Sales-Tax-Holiday-Fact-Sheet.pdf",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Back-to-School (CPI-adjusted caps): clothing $156 or less per article; computers, software and school computer supplies $1,173 or less per single purchase; textbooks $47 or less per book; school/art supplies and instructional material $78 or less per item.",
+     "source": "https://www.revenue.alabama.gov/wp-content/uploads/2025/11/2026-Back-to-School-Sales-Tax-Holiday-Fact-Sheet.pdf",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "Severe Weather Preparedness holiday, Friday of the last full weekend in February through Sunday (Feb 26-28, 2027): batteries, radios, flashlights, tarps, first aid kits, fire extinguishers, etc. $94 or less each; portable generators and power cords $1,564 or less.",
+     "source": "https://www.revenue.alabama.gov/wp-content/uploads/2025/11/2026-Severe-Weather-Sales-Tax-Holiday-Fact-Sheet.pdf",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "No, only state tax is waived automatically; counties and municipalities may opt in by resolution or ordinance adopted at least 90 days before the holiday (\"Local sales tax may still apply\").",
+     "source": "https://www.revenue.alabama.gov/sales-use/sales-tax-holidays/",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.revenue.alabama.gov/sales-use/sales-tax-holidays/",
+     "source": "https://www.revenue.alabama.gov/sales-use/sales-tax-holidays/",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "Price caps were CPI-adjusted under Act 2025-309 (formerly $100 clothing, $750 computers, etc.). The ADOR fact sheet prints the computer cap as \"$1.173\", evidently meaning $1,173. 2027 back-to-school dates are computed from the statutory rule."
+  },
+  {
+   "id": "AK",
+   "name": "Alaska",
+   "slug": "alaska",
+   "checked_date": "2026-12-22",
+   "summary": "Alaska. Sales tax holiday: no (no statewide sales tax; exemptions are mostly set locally by each municipality). 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Alaska Department of Commerce, Community, and Economic Development - Office of the State Assessor",
+     "source": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "source": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "no - 'The State of Alaska does NOT levy a sales tax'; cities and boroughs may levy local sales taxes with voter approval.",
+     "source": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no (no statewide sales tax; exemptions are mostly set locally by each municipality).",
+     "source": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None at the state level.",
+     "source": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable; local sales taxes and their exemptions are set by each municipality.",
+     "source": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "source": "https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "No statewide sales tax, but many municipalities levy local sales taxes."
+  },
+  {
+   "id": "AZ",
+   "name": "Arizona",
+   "slug": "arizona",
+   "checked_date": "2026-12-22",
+   "summary": "Arizona. Sales tax holiday: no (none listed by the Department of Revenue). 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Arizona Department of Revenue",
+     "source": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "source": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - Arizona levies a transaction privilege tax (TPT) on vendors, 'commonly referred to as a sales tax'; rates vary by business activity, city and county.",
+     "source": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no (none listed by the Department of Revenue).",
+     "source": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "source": "https://www.azdor.gov/business/transaction-privilege-tax",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on ADOR's TPT pages; a TPT holiday bill has been introduced in the legislature in past sessions but none is in effect."
+  },
+  {
+   "id": "AR",
+   "name": "Arkansas",
+   "slug": "arkansas",
+   "checked_date": "2026-12-18",
+   "summary": "Arkansas. Sales tax holiday: yes (Back-to-School, Act 757 of 2011). 2027 dates: Not yet announced; by law the holiday occurs during the first weekend of August each year (12:01 a.m. Saturday to 11:59 p.m. Sunday). Items covered: Clothing under $100 per item; clothing accessories/equipment under $50; listed electronic devices (calculators, laptops, tablets, printers, etc.), school supplies, school art supplies and school instructional materials with no price cap.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Arkansas Department of Finance and Administration",
+     "source": "https://www.dfa.arkansas.gov/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.dfa.arkansas.gov/",
+     "source": "https://www.dfa.arkansas.gov/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes",
+     "source": "https://www.dfa.arkansas.gov/wp-content/uploads/Sales_Tax_Holiday_Instructions_2026.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (Back-to-School, Act 757 of 2011)",
+     "source": "https://www.dfa.arkansas.gov/wp-content/uploads/Sales_Tax_Holiday_Instructions_2026.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not yet announced; by law the holiday occurs during the first weekend of August each year (12:01 a.m. Saturday to 11:59 p.m. Sunday).",
+     "source": "https://www.dfa.arkansas.gov/wp-content/uploads/Sales_Tax_Holiday_Instructions_2026.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "12:01 a.m. Saturday, August 1, 2026 through 11:59 p.m. Sunday, August 2, 2026.",
+     "source": "https://www.dfa.arkansas.gov/office/taxes/excise-tax-administration/sales-use-tax/2024-sales-tax-holiday/",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Clothing under $100 per item; clothing accessories/equipment under $50; listed electronic devices (calculators, laptops, tablets, printers, etc.), school supplies, school art supplies and school instructional materials with no price cap.",
+     "source": "https://www.dfa.arkansas.gov/wp-content/uploads/Sales_Tax_Holiday_Instructions_2026.pdf",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Yes, both state and local sales and use taxes are waived.",
+     "source": "https://www.dfa.arkansas.gov/wp-content/uploads/Sales_Tax_Holiday_Instructions_2026.pdf",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.dfa.arkansas.gov/office/taxes/excise-tax-administration/sales-use-tax/2024-sales-tax-holiday/",
+     "source": "https://www.dfa.arkansas.gov/office/taxes/excise-tax-administration/sales-use-tax/2024-sales-tax-holiday/",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "other_holidays",
+     "reason": "DFA holiday pages mention no other holiday; no official page found confirming whether any other holiday exists."
+    }
+   ],
+   "notes": "Arkansas's first-weekend-of-August rule is ambiguous for 2027 since August 1, 2027 is a Sunday; DFA had not announced 2027 dates."
+  },
+  {
+   "id": "CA",
+   "name": "California",
+   "slug": "california",
+   "checked_date": "2026-12-22",
+   "summary": "California. Sales tax holiday: no (none listed by CDTFA). 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "California Department of Tax and Fee Administration",
+     "source": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "source": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - statewide sales and use tax rate is 7.25 percent, plus any voter- or locally approved district taxes.",
+     "source": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no (none listed by CDTFA).",
+     "source": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "source": "https://www.cdtfa.ca.gov/industry/new-permit-and-license-holders/managing-your-sales.htm",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on CDTFA pages read."
+  },
+  {
+   "id": "CO",
+   "name": "Colorado",
+   "slug": "colorado",
+   "checked_date": "2026-12-22",
+   "summary": "Colorado. Sales tax holiday: no (none mentioned in the Department of Revenue Sales Tax Guide). 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Colorado Department of Revenue, Taxation Division",
+     "source": "https://tax.colorado.gov/sales-use-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://tax.colorado.gov/sales-use-tax",
+     "source": "https://tax.colorado.gov/sales-use-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 'Colorado state sales tax is imposed at a rate of 2.9%'; cities, counties and special districts also levy sales taxes.",
+     "source": "https://tax.colorado.gov/sites/default/files/documents/Sales_Tax_Guide_May_2026.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no (none mentioned in the Department of Revenue Sales Tax Guide).",
+     "source": "https://tax.colorado.gov/sites/default/files/documents/Sales_Tax_Guide_May_2026.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.colorado.gov/sites/default/files/documents/Sales_Tax_Guide_May_2026.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.colorado.gov/sites/default/files/documents/Sales_Tax_Guide_May_2026.pdf",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.colorado.gov/sites/default/files/documents/Sales_Tax_Guide_May_2026.pdf",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None mentioned.",
+     "source": "https://tax.colorado.gov/sites/default/files/documents/Sales_Tax_Guide_May_2026.pdf",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.colorado.gov/sites/default/files/documents/Sales_Tax_Guide_May_2026.pdf",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://tax.colorado.gov/sales-use-tax",
+     "source": "https://tax.colorado.gov/sales-use-tax",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on its absence from the May 2026 Sales Tax Guide."
+  },
+  {
+   "id": "CT",
+   "name": "Connecticut",
+   "slug": "connecticut",
+   "checked_date": "2026-12-18",
+   "summary": "Connecticut. Sales tax holiday: yes (Sales Tax Free Week). 2027 dates: Not yet announced; under Conn. Gen. Stat. 12-407e the week begins on the third Sunday in August and ends the following Saturday (works out to Aug 15-21, 2027). Items covered: Most clothing and footwear priced under $300 per item (raised from $100 by Public Act 26-68), plus backpacks and cleats; excludes athletic/protective gear, jewelry, handbags, luggage, umbrellas, wallets, watches.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Connecticut Department of Revenue Services",
+     "source": "https://portal.ct.gov/drs",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://portal.ct.gov/drs",
+     "source": "https://portal.ct.gov/drs",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes",
+     "source": "https://portal.ct.gov/drs/sales-tax/sales-tax-free-week",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (Sales Tax Free Week)",
+     "source": "https://portal.ct.gov/drs/sales-tax/sales-tax-free-week",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not yet announced; under Conn. Gen. Stat. 12-407e the week begins on the third Sunday in August and ends the following Saturday (works out to Aug 15-21, 2027).",
+     "source": "https://portal.ct.gov/DRS/Publications/Informational-Publications/2015/IP-201522-Annual-OneWeek-Sales-and-Use-Tax-Exclusion-for-Clothing-and-Footwear-Costing-Less-Than-100",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Sunday, August 16 through Saturday, August 22, 2026.",
+     "source": "https://portal.ct.gov/drs/sales-tax/sales-tax-free-week",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Most clothing and footwear priced under $300 per item (raised from $100 by Public Act 26-68), plus backpacks and cleats; excludes athletic/protective gear, jewelry, handbags, luggage, umbrellas, wallets, watches.",
+     "source": "https://portal.ct.gov/governor/news/press-releases/2026/08-2026/governor-lamont-announces-sales-tax-reductions",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None; separately, nonelectronic school supplies have been exempt year-round since July 1, 2026 (Public Act 26-76).",
+     "source": "https://portal.ct.gov/governor/news/press-releases/2026/08-2026/governor-lamont-announces-sales-tax-reductions",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "info_url": {
+     "value": "https://portal.ct.gov/drs/sales-tax/sales-tax-free-week",
+     "source": "https://portal.ct.gov/drs/sales-tax/sales-tax-free-week",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "local_taxes_included",
+     "reason": "DRS page does not address local taxes (Connecticut is not known to have local sales taxes, but no official page confirming this was read)."
+    }
+   ],
+   "notes": "2026 law raised the cap from $100 to $300 and added backpacks/cleats; school supplies became permanently exempt July 1, 2026."
+  },
+  {
+   "id": "DE",
+   "name": "Delaware",
+   "slug": "delaware",
+   "checked_date": "2026-12-22",
+   "summary": "Delaware. Sales tax holiday: no (no sales tax). 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Delaware Division of Revenue",
+     "source": "https://revenue.delaware.gov",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://revenue.delaware.gov",
+     "source": "https://revenue.delaware.gov",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "no - 'Delaware does not impose a state or local sales tax'; it levies a gross receipts tax on businesses instead.",
+     "source": "https://revenue.delaware.gov/business-tax-forms/doing-business-in-delaware/step-4-gross-receipts-taxes/",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no (no sales tax).",
+     "source": "https://revenue.delaware.gov/business-tax-forms/doing-business-in-delaware/step-4-gross-receipts-taxes/",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://revenue.delaware.gov/business-tax-forms/doing-business-in-delaware/step-4-gross-receipts-taxes/",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://revenue.delaware.gov/business-tax-forms/doing-business-in-delaware/step-4-gross-receipts-taxes/",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://revenue.delaware.gov/business-tax-forms/doing-business-in-delaware/step-4-gross-receipts-taxes/",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None (no sales tax).",
+     "source": "https://revenue.delaware.gov/business-tax-forms/doing-business-in-delaware/step-4-gross-receipts-taxes/",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable; no state or local sales tax.",
+     "source": "https://revenue.delaware.gov/business-tax-forms/doing-business-in-delaware/step-4-gross-receipts-taxes/",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://revenue.delaware.gov/business-tax-forms/doing-business-in-delaware/step-4-gross-receipts-taxes/",
+     "source": "https://revenue.delaware.gov/business-tax-forms/doing-business-in-delaware/step-4-gross-receipts-taxes/",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": null
+  },
+  {
+   "id": "DC",
+   "name": "District of Columbia",
+   "slug": "district-of-columbia",
+   "checked_date": "2026-12-22",
+   "summary": "District of Columbia. Sales tax holiday: no (none listed by the Office of Tax and Revenue). 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "DC Office of Tax and Revenue",
+     "source": "https://otr.cfo.dc.gov/page/sales-use-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://otr.cfo.dc.gov/page/sales-use-tax",
+     "source": "https://otr.cfo.dc.gov/page/sales-use-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - '6.0% - General rate for tangible personal property and selected services.'",
+     "source": "https://cfo.dc.gov/page/tax-rates-and-revenues-sales-and-use-taxes-alcoholic-beverage-taxes-and-tobacco-taxes",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no (none listed by the Office of Tax and Revenue).",
+     "source": "https://otr.cfo.dc.gov/page/sales-use-tax",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://otr.cfo.dc.gov/page/sales-use-tax",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://otr.cfo.dc.gov/page/sales-use-tax",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://otr.cfo.dc.gov/page/sales-use-tax",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://otr.cfo.dc.gov/page/sales-use-tax",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable; DC has a single district-wide rate.",
+     "source": "https://cfo.dc.gov/page/tax-rates-and-revenues-sales-and-use-taxes-alcoholic-beverage-taxes-and-tobacco-taxes",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://otr.cfo.dc.gov/page/sales-use-tax",
+     "source": "https://otr.cfo.dc.gov/page/sales-use-tax",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on its absence from OTR and CFO tax-rate pages."
+  },
+  {
+   "id": "FL",
+   "name": "Florida",
+   "slug": "florida",
+   "checked_date": "2026-12-18",
+   "summary": "Florida. Sales tax holiday: yes (permanent annual Back-to-School holiday). 2027 dates: Not separately announced; by statute (s. 212.08(20), F.S., as amended by Ch. 2026-239) the permanent Back-to-School holiday runs July 20 through August 20 each year, so July 20 - August 20, 2027. Items covered: Clothing, footwear, wallets, bags, backpacks and diaper bags $100 or less per item; certain school supplies $50 or less; learning aids and jigsaw puzzles $30 or less; personal computers and certain accessories $1,500 or less (noncommercial home/personal use).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Florida Department of Revenue",
+     "source": "https://floridarevenue.com/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://floridarevenue.com/",
+     "source": "https://floridarevenue.com/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes",
+     "source": "https://floridarevenue.com/taxes/tips/Documents/TIP_26A01-11.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (permanent annual Back-to-School holiday)",
+     "source": "https://www.flsenate.gov/Committees/BillSummaries/2026E/html/7031",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not separately announced; by statute (s. 212.08(20), F.S., as amended by Ch. 2026-239) the permanent Back-to-School holiday runs July 20 through August 20 each year, so July 20 - August 20, 2027.",
+     "source": "https://www.flsenate.gov/Committees/BillSummaries/2026E/html/7031",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "July 20, 2026 through August 20, 2026.",
+     "source": "https://floridarevenue.com/taxes/tips/Documents/TIP_26A01-11.pdf",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Clothing, footwear, wallets, bags, backpacks and diaper bags $100 or less per item; certain school supplies $50 or less; learning aids and jigsaw puzzles $30 or less; personal computers and certain accessories $1,500 or less (noncommercial home/personal use).",
+     "source": "https://floridarevenue.com/taxes/tips/Documents/TIP_26A01-11.pdf",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "Hunting, Fishing, and Camping holiday Sept 1 - Dec 31, 2026 (one-time): camping items up to $30-$200 by type, fishing items up to $10-$150, hunting firearms/ammunition/bows with no cap.",
+     "source": "https://floridarevenue.com/taxes/tips/Documents/TIP_26A01-06.pdf",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "info_url": {
+     "value": "https://floridarevenue.com/Pages/SalesTaxHolidays.aspx",
+     "source": "https://floridarevenue.com/Pages/SalesTaxHolidays.aspx",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "local_taxes_included",
+     "reason": "The 2026 TIP does not address local discretionary sales surtax; the consumer FAQ PDF could not be fetched (robots disallowed)."
+    }
+   ],
+   "notes": "2026 special session law (HB 7031, Ch. 2026-239) moved the permanent Back-to-School holiday from all of August to July 20 - August 20 each year. The 2026 hunting/fishing/camping holiday was one-time (not permanent). The DOR holiday overview page did not render its contents."
+  },
+  {
+   "id": "GA",
+   "name": "Georgia",
+   "slug": "georgia",
+   "checked_date": "2026-12-22",
+   "summary": "Georgia. Sales tax holiday: no - lapsed; the last back-to-school holiday listed by DOR was July 30-31, 2016. No official page read states the year it formally ended. 2027 dates: None scheduled; a recurring Aug 7-13 holiday was proposed in a 2025 bill (fiscal note LC 50 0979) but no enacted holiday was found. Items covered: Last holiday (July 30-31, 2016): clothing and footwear $100 or less per item; computers, components and prewritten software $1,000 or less (noncommercial use); listed school supplies $20 or less.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Georgia Department of Revenue",
+     "source": "https://dor.georgia.gov",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://dor.georgia.gov",
+     "source": "https://dor.georgia.gov",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - state sales and use tax (4% state rate in DOR's example) plus county local taxes.",
+     "source": "https://dor.georgia.gov/taxes/sales-use-tax/what-subject-sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - lapsed; the last back-to-school holiday listed by DOR was July 30-31, 2016. No official page read states the year it formally ended.",
+     "source": "https://dor.georgia.gov/node/23511",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "None scheduled; a recurring Aug 7-13 holiday was proposed in a 2025 bill (fiscal note LC 50 0979) but no enacted holiday was found.",
+     "source": "https://opb.georgia.gov/document/fiscal-notes-2025/lc-50-0979/download",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "items_covered": {
+     "value": "Last holiday (July 30-31, 2016): clothing and footwear $100 or less per item; computers, components and prewritten software $1,000 or less (noncommercial use); listed school supplies $20 or less.",
+     "source": "https://dor.georgia.gov/document/publication/july-2016-sales-tax-holidaypdf/download",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "local_taxes_included": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "info_url": {
+     "value": "https://dor.georgia.gov/node/23511",
+     "source": "https://dor.georgia.gov/node/23511",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "holiday_2026_dates",
+     "reason": "No 2026 holiday found; no official page explicitly says none was held."
+    },
+    {
+     "field": "other_holidays",
+     "reason": "Earlier Energy Star/WaterSense holidays not confirmed on an official page read."
+    },
+    {
+     "field": "local_taxes_included",
+     "reason": "2016 DOR announcement does not address local taxes."
+    },
+    {
+     "field": "holiday_2026_dates",
+     "reason": "no source page was recorded for this value"
+    }
+   ],
+   "notes": "Georgia's back-to-school holiday was last held July 30-31, 2016; no official page read gives an end year. A 2025 bill proposed a recurring week-long August holiday (state and local taxes) but it does not appear to have been enacted."
+  },
+  {
+   "id": "HI",
+   "name": "Hawaii",
+   "slug": "hawaii",
+   "checked_date": "2026-12-22",
+   "summary": "Hawaii. Sales tax holiday: no (no sales tax; no GET holiday listed). 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Hawaii Department of Taxation",
+     "source": "https://tax.hawaii.gov",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://tax.hawaii.gov",
+     "source": "https://tax.hawaii.gov",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "no - 'Hawaii does not have a sales tax; instead, we have the GET, which is assessed on all business activities' (4% general rate plus 0.5% county surcharge in all four counties).",
+     "source": "https://tax.hawaii.gov/?p=7651",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no (no sales tax; no GET holiday listed).",
+     "source": "https://tax.hawaii.gov/?p=7651",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.hawaii.gov/?p=7651",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.hawaii.gov/?p=7651",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.hawaii.gov/?p=7651",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://tax.hawaii.gov/?p=7651",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable.",
+     "source": "https://tax.hawaii.gov/?p=7651",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://tax.hawaii.gov/?p=7651",
+     "source": "https://tax.hawaii.gov/?p=7651",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "Hawaii has no sales tax but a general excise tax (GET) on businesses that is usually passed on to buyers."
+  },
+  {
+   "id": "ID",
+   "name": "Idaho",
+   "slug": "idaho",
+   "checked_date": "2026-12-22",
+   "summary": "Idaho. Sales tax holiday: no (none listed by the State Tax Commission). 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Idaho State Tax Commission",
+     "source": "https://tax.idaho.gov/sales",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://tax.idaho.gov/sales",
+     "source": "https://tax.idaho.gov/sales",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - Idaho levies a statewide sales and use tax; some cities and auditorium districts levy local sales taxes.",
+     "source": "https://tax.idaho.gov/sales",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no (none listed by the State Tax Commission).",
+     "source": "https://tax.idaho.gov/sales",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.idaho.gov/sales",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.idaho.gov/sales",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.idaho.gov/sales",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://tax.idaho.gov/sales",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.idaho.gov/sales",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://tax.idaho.gov/sales",
+     "source": "https://tax.idaho.gov/sales",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on its absence from the Tax Commission's sales tax pages."
+  },
+  {
+   "id": "IL",
+   "name": "Illinois",
+   "slug": "illinois",
+   "checked_date": "2026-12-22",
+   "summary": "Illinois. Sales tax holiday: no - the most recent was a one-time 10-day holiday, Aug 5-14, 2022 (35 ILCS 120/2-8, 2-10); no later holiday enacted. 2027 dates: not confirmed. Items covered: 2022 holiday: state rate cut from 6.25% to 1.25% on clothing and footwear under $125 per item and on school supplies (no price cap).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Illinois Department of Revenue",
+     "source": "https://tax.illinois.gov",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://tax.illinois.gov",
+     "source": "https://tax.illinois.gov",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 6.25% general merchandise state rate.",
+     "source": "https://www.ilga.gov/Documents/legislation/ilcs/documents/003501200K2-8.htm",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - the most recent was a one-time 10-day holiday, Aug 5-14, 2022 (35 ILCS 120/2-8, 2-10); no later holiday enacted.",
+     "source": "https://content.govdelivery.com/accounts/ILDOR/bulletins/326a842",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "items_covered": {
+     "value": "2022 holiday: state rate cut from 6.25% to 1.25% on clothing and footwear under $125 per item and on school supplies (no price cap).",
+     "source": "https://content.govdelivery.com/accounts/ILDOR/bulletins/326a842",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "local_taxes_included": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "info_url": {
+     "value": "https://content.govdelivery.com/accounts/ILDOR/bulletins/326a842",
+     "source": "https://content.govdelivery.com/accounts/ILDOR/bulletins/326a842",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "holiday_2027_dates",
+     "reason": "No official page states that no 2027 holiday is scheduled; none found."
+    },
+    {
+     "field": "holiday_2026_dates",
+     "reason": "No official page explicitly says none was held in 2026."
+    },
+    {
+     "field": "other_holidays",
+     "reason": "Not checked (earlier 2010 holiday not confirmed on an official page)."
+    },
+    {
+     "field": "local_taxes_included",
+     "reason": "2022 IDOR bulletin and statute section read do not address local taxes."
+    },
+    {
+     "field": "holiday_2027_dates",
+     "reason": "no source page was recorded for this value"
+    },
+    {
+     "field": "holiday_2026_dates",
+     "reason": "no source page was recorded for this value"
+    }
+   ],
+   "notes": "Illinois' 2022 holiday was a reduced rate (1.25%), not a full exemption, and was one-time under the FY23 budget; it ended Aug 14, 2022."
+  },
+  {
+   "id": "IN",
+   "name": "Indiana",
+   "slug": "indiana",
+   "checked_date": "2026-12-22",
+   "summary": "Indiana. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday found). Items covered: Not applicable (no sales tax holiday found).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Indiana Department of Revenue",
+     "source": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "source": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 'Indiana's sales tax is 7%.'",
+     "source": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None found.",
+     "source": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "source": "https://secure.in.gov/dor/business-tax/business-tax-faqs/",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "has_sales_tax_holiday",
+     "reason": "No official page states outright that the state has no holiday; 'no' is based on the revenue agency's sales tax pages listing none."
+    }
+   ],
+   "notes": null
+  },
+  {
+   "id": "IA",
+   "name": "Iowa",
+   "slug": "iowa",
+   "checked_date": "2026-12-22",
+   "summary": "Iowa. Sales tax holiday: yes - annual clothing and footwear holiday. 2027 dates: Not separately announced; set as the first Friday and Saturday of August (12:01 a.m. Friday to midnight Saturday), which would be Aug 6-7, 2027 (calculated). Items covered: Clothing and footwear priced under $100.00 per article; excludes watches, jewelry, umbrellas, sporting/protective gear, etc.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Iowa Department of Revenue",
+     "source": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "source": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - statewide sales tax plus local option sales tax.",
+     "source": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes - annual clothing and footwear holiday.",
+     "source": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not separately announced; set as the first Friday and Saturday of August (12:01 a.m. Friday to midnight Saturday), which would be Aug 6-7, 2027 (calculated).",
+     "source": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "First Friday and Saturday of August: Aug 7-8, 2026 (calculated from the rule).",
+     "source": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Clothing and footwear priced under $100.00 per article; excludes watches, jewelry, umbrellas, sporting/protective gear, etc.",
+     "source": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None found.",
+     "source": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "yes - 'No sales tax or local option sales tax will be collected' on qualifying items.",
+     "source": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "source": "https://revenue.iowa.gov/taxes/tax-guidance/sales-use-excise-tax/iowas-annual-sales-tax-holiday",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "holiday_2026_dates",
+     "reason": "DOR page (last updated June 2024) gives only the rule, not dated 2026 days; dates computed."
+    }
+   ],
+   "notes": "The caller expected Iowa might have repealed its holiday; the DOR page still describes it as annual and Iowa Code 2026 chapter 423 still appears in search results. No repeal found."
+  },
+  {
+   "id": "KS",
+   "name": "Kansas",
+   "slug": "kansas",
+   "checked_date": "2026-12-22",
+   "summary": "Kansas. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday found). Items covered: Not applicable (no sales tax holiday found).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Kansas Department of Revenue",
+     "source": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "source": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 'The state rate is 6.50%'; various cities and counties add local sales tax.",
+     "source": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None found.",
+     "source": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "source": "https://www.ksrevenue.gov/faqs-taxsales.html",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "has_sales_tax_holiday",
+     "reason": "No official page states outright that the state has no holiday; 'no' is based on the revenue agency's sales tax pages listing none."
+    }
+   ],
+   "notes": null
+  },
+  {
+   "id": "KY",
+   "name": "Kentucky",
+   "slug": "kentucky",
+   "checked_date": "2026-12-22",
+   "summary": "Kentucky. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday found). Items covered: Not applicable (no sales tax holiday found).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Kentucky Department of Revenue",
+     "source": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+     "source": "https://revenue.ky.gov/Business/Sales-Use-Tax/Pages/default.aspx",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 6% sales and use tax (KRS 139.310, 139.330).",
+     "source": "https://revenue.ky.gov/News/Publications/Sales Tax Newsletters/Sales Tax Facts - Summer 2026.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://revenue.ky.gov/News/Publications/Sales Tax Newsletters/Sales Tax Facts - Summer 2026.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://revenue.ky.gov/News/Publications/Sales Tax Newsletters/Sales Tax Facts - Summer 2026.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://revenue.ky.gov/News/Publications/Sales Tax Newsletters/Sales Tax Facts - Summer 2026.pdf",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://revenue.ky.gov/News/Publications/Sales Tax Newsletters/Sales Tax Facts - Summer 2026.pdf",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None found.",
+     "source": "https://revenue.ky.gov/News/Publications/Sales Tax Newsletters/Sales Tax Facts - Summer 2026.pdf",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://revenue.ky.gov/News/Publications/Sales Tax Newsletters/Sales Tax Facts - Summer 2026.pdf",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://revenue.ky.gov/News/Publications/Sales Tax Newsletters/Sales Tax Facts - Summer 2026.pdf",
+     "source": "https://revenue.ky.gov/News/Publications/Sales Tax Newsletters/Sales Tax Facts - Summer 2026.pdf",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "has_sales_tax_holiday",
+     "reason": "No official page states outright that the state has no holiday; 'no' is based on the revenue agency's sales tax pages listing none."
+    }
+   ],
+   "notes": "The DOR's Summer 2026 Sales Tax Facts newsletter mentions no holiday. Bills to create one have been filed in the legislature (e.g. 2026 RS HB 175) but none found enacted."
+  },
+  {
+   "id": "LA",
+   "name": "Louisiana",
+   "slug": "louisiana",
+   "checked_date": "2026-12-22",
+   "summary": "Louisiana. Sales tax holiday: repealed - the general Annual Louisiana Sales Tax Holiday (R.S. 47:305.54) and Hurricane Preparedness holiday (R.S. 47:305.58) are listed 'Suspended / Repealed' by Act 11 of the Third Extraordinary Session (status as of 12/31/24). The Second Amendment Weekend holiday remains. 2027 dates: General holiday: none (repealed). Second Amendment Weekend 2027 not yet announced. Items covered: Second Amendment Weekend only: firearms, ammunition and specified hunting supplies (archery items, hunting apparel, certain knives); excludes hunting dogs, feed, off-road vehicles, vessels, business purchases.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Louisiana Department of Revenue",
+     "source": "https://revenue.louisiana.gov/businesses/general-resources/sales-tax-holdays",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://revenue.louisiana.gov/businesses/general-resources/sales-tax-holdays",
+     "source": "https://revenue.louisiana.gov/businesses/general-resources/sales-tax-holdays",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - statewide sales tax plus local sales taxes.",
+     "source": "https://revenue.louisiana.gov/news-and-announcements/2026/hunters-get-a-tax-break-during-the-2nd-amendment-weekend-sales-tax-holiday-sept-4-6/",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "repealed - the general Annual Louisiana Sales Tax Holiday (R.S. 47:305.54) and Hurricane Preparedness holiday (R.S. 47:305.58) are listed 'Suspended / Repealed' by Act 11 of the Third Extraordinary Session (status as of 12/31/24). The Second Amendment Weekend holiday remains.",
+     "source": "https://dam.ldr.la.gov/miscellaneous/Chart%20of%20Repealed%20Sales%20and%20Use%20Tax%20Exclusions%20and%20Exemptions%201.2.24.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "General holiday: none (repealed). Second Amendment Weekend 2027 not yet announced.",
+     "source": "https://dam.ldr.la.gov/miscellaneous/Chart%20of%20Repealed%20Sales%20and%20Use%20Tax%20Exclusions%20and%20Exemptions%201.2.24.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "No general holiday. Second Amendment Weekend: Fri Sept 4 - Sun Sept 6, 2026.",
+     "source": "https://revenue.louisiana.gov/news-and-announcements/2026/hunters-get-a-tax-break-during-the-2nd-amendment-weekend-sales-tax-holiday-sept-4-6/",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Second Amendment Weekend only: firearms, ammunition and specified hunting supplies (archery items, hunting apparel, certain knives); excludes hunting dogs, feed, off-road vehicles, vessels, business purchases.",
+     "source": "https://revenue.louisiana.gov/news-and-announcements/2026/hunters-get-a-tax-break-during-the-2nd-amendment-weekend-sales-tax-holiday-sept-4-6/",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "Second Amendment Weekend Sales Tax Holiday (Sept 4-6, 2026). Hurricane Laura/Delta/COVID-19 holiday (R.S. 47:305.74) expired and repealed.",
+     "source": "https://revenue.louisiana.gov/news-and-announcements/2026/hunters-get-a-tax-break-during-the-2nd-amendment-weekend-sales-tax-holiday-sept-4-6/",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "yes for Second Amendment Weekend - exempt from 'state and local sales tax'.",
+     "source": "https://revenue.louisiana.gov/news-and-announcements/2026/hunters-get-a-tax-break-during-the-2nd-amendment-weekend-sales-tax-holiday-sept-4-6/",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://revenue.louisiana.gov/SecondAmendment",
+     "source": "https://revenue.louisiana.gov/SecondAmendment",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "holiday_2027_dates",
+     "reason": "LDR does not state the date rule for the Second Amendment Weekend."
+    }
+   ],
+   "notes": "LDR chart labels the repealing law 'Act 11 of the Third Extraordinary Session, 2023'; the sales tax reform session was actually held in late 2024 (repeals effective by 1/1/2025). Repeal year recorded as 2024/2025 from the chart's 'as of 12/31/24' status."
+  },
+  {
+   "id": "ME",
+   "name": "Maine",
+   "slug": "maine",
+   "checked_date": "2026-12-22",
+   "summary": "Maine. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday found). Items covered: Not applicable (no sales tax holiday found).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Maine Revenue Services",
+     "source": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "source": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - Maine levies a statewide sales and use tax (rates linked from the MRS FAQ).",
+     "source": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None found.",
+     "source": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "source": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "has_sales_tax_holiday",
+     "reason": "No official page states outright that the state has no holiday; 'no' is based on the revenue agency's sales tax pages listing none."
+    }
+   ],
+   "notes": "Holiday bills have been introduced in past legislatures (e.g. LD 759, 127th) but none found enacted."
+  },
+  {
+   "id": "MD",
+   "name": "Maryland",
+   "slug": "maryland",
+   "checked_date": "2026-12-22",
+   "summary": "Maryland. Sales tax holiday: yes - Shop Maryland Tax-Free Week. 2027 dates: not confirmed. Items covered: Clothing and footwear $100 or less per item; first $40 of a backpack or bookbag. Accessories (jewelry, handbags, ties) stay taxable.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Comptroller of Maryland",
+     "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/media/2026/07-15-2026-comptroller-announces-2026-shop-maryland-tax-free-week-and-cash-prize-video-contest.pdf",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/media/2026/07-15-2026-comptroller-announces-2026-shop-maryland-tax-free-week-and-cash-prize-video-contest.pdf",
+     "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/media/2026/07-15-2026-comptroller-announces-2026-shop-maryland-tax-free-week-and-cash-prize-video-contest.pdf",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 6% sales and use tax.",
+     "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/media/2026/07-15-2026-comptroller-announces-2026-shop-maryland-tax-free-week-and-cash-prize-video-contest.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes - Shop Maryland Tax-Free Week.",
+     "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/media/2026/07-15-2026-comptroller-announces-2026-shop-maryland-tax-free-week-and-cash-prize-video-contest.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Sunday, Aug 9, 2026, 12:01 a.m. through Saturday, Aug 15, 2026, 11:59 p.m.",
+     "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/media-kits/Tax-Free-Week-Faqs.pdf",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Clothing and footwear $100 or less per item; first $40 of a backpack or bookbag. Accessories (jewelry, handbags, ties) stay taxable.",
+     "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/media-kits/Tax-Free-Week-Faqs.pdf",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "Shop Maryland Energy Weekend: ENERGY STAR air conditioners, washers/dryers, refrigerators, furnaces, heat pumps, boilers, CFL bulbs, dehumidifiers, programmable thermostats; Feb 14-16, 2026.",
+     "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/media/2026/02-04-2026-shop-maryland-energy-weekend-2026.pdf",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable; official pages cite only the state 6% tax.",
+     "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/media-kits/Tax-Free-Week-Faqs.pdf",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/media-kits/Tax-Free-Week-Faqs.pdf",
+     "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/media-kits/Tax-Free-Week-Faqs.pdf",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "holiday_2027_dates",
+     "reason": "Comptroller pages give only the 2026 dates and do not state the statutory rule (Tax-General 11-228); statute text not read on an official site."
+    },
+    {
+     "field": "holiday_2027_dates",
+     "reason": "no source page was recorded for this value"
+    }
+   ],
+   "notes": "Tax-Free Week has run Sunday to Saturday in mid-August; Energy Weekend aligns with Presidents' Day weekend in February (2026: Feb 14-16)."
+  },
+  {
+   "id": "MA",
+   "name": "Massachusetts",
+   "slug": "massachusetts",
+   "checked_date": "2026-12-22",
+   "summary": "Massachusetts. Sales tax holiday: yes - annual two-day sales tax holiday (M.G.L. c. 64H s. 6A). 2027 dates: not yet announced; the legislature designates a two-day August weekend by joint resolution by June 15, otherwise the Commissioner of Revenue sets it by July 1. Items covered: Most retail items for personal use priced $2,500 or less per single item (items may be combined). Excludes meals, motor vehicles, motorboats, telecom, utilities, tobacco, marijuana, alcohol.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Massachusetts Department of Revenue",
+     "source": "https://mass.gov/info-details/massachusetts-sales-tax-holiday-frequently-asked-questions",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://mass.gov/info-details/massachusetts-sales-tax-holiday-frequently-asked-questions",
+     "source": "https://mass.gov/info-details/massachusetts-sales-tax-holiday-frequently-asked-questions",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - statewide sales tax.",
+     "source": "https://mass.gov/info-details/massachusetts-sales-tax-holiday-frequently-asked-questions",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes - annual two-day sales tax holiday (M.G.L. c. 64H s. 6A).",
+     "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter64H/Section6a",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "not yet announced; the legislature designates a two-day August weekend by joint resolution by June 15, otherwise the Commissioner of Revenue sets it by July 1.",
+     "source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter64H/Section6a",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Saturday, Aug 8 and Sunday, Aug 9, 2026.",
+     "source": "https://mass.gov/info-details/massachusetts-sales-tax-holiday-frequently-asked-questions",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Most retail items for personal use priced $2,500 or less per single item (items may be combined). Excludes meals, motor vehicles, motorboats, telecom, utilities, tobacco, marijuana, alcohol.",
+     "source": "https://mass.gov/info-details/massachusetts-sales-tax-holiday-frequently-asked-questions",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None found.",
+     "source": "https://mass.gov/info-details/massachusetts-sales-tax-holiday-frequently-asked-questions",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable for goods (no local sales tax on goods); meals are not exempt during the holiday.",
+     "source": "https://mass.gov/info-details/massachusetts-sales-tax-holiday-frequently-asked-questions",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://mass.gov/info-details/massachusetts-sales-tax-holiday-frequently-asked-questions",
+     "source": "https://mass.gov/info-details/massachusetts-sales-tax-holiday-frequently-asked-questions",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "local_taxes_included",
+     "reason": "DOR FAQ does not address local taxes beyond excluding meals."
+    }
+   ],
+   "notes": null
+  },
+  {
+   "id": "MI",
+   "name": "Michigan",
+   "slug": "michigan",
+   "checked_date": "2026-12-22",
+   "summary": "Michigan. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday found). Items covered: Not applicable (no sales tax holiday found).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Michigan Department of Treasury",
+     "source": "https://www.michigan.gov/en/taxes/business-taxes/sales-use-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.michigan.gov/en/taxes/business-taxes/sales-use-tax",
+     "source": "https://www.michigan.gov/en/taxes/business-taxes/sales-use-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - statewide sales and use tax administered by Treasury.",
+     "source": "https://www.michigan.gov/en/taxes/business-taxes/sales-use-tax",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://www.michigan.gov/taxes/business-taxes/sales-use-tax/information/exemptions-faq",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.michigan.gov/taxes/business-taxes/sales-use-tax/information/exemptions-faq",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.michigan.gov/taxes/business-taxes/sales-use-tax/information/exemptions-faq",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.michigan.gov/taxes/business-taxes/sales-use-tax/information/exemptions-faq",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None found.",
+     "source": "https://www.michigan.gov/taxes/business-taxes/sales-use-tax/information/exemptions-faq",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.michigan.gov/taxes/business-taxes/sales-use-tax/information/exemptions-faq",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.michigan.gov/taxes/business-taxes/sales-use-tax/information/exemptions-faq",
+     "source": "https://www.michigan.gov/taxes/business-taxes/sales-use-tax/information/exemptions-faq",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "has_sales_tax_holiday",
+     "reason": "No official page states outright that the state has no holiday; 'no' is based on the revenue agency's sales tax pages listing none."
+    }
+   ],
+   "notes": "Gov. Whitmer proposed suspending sales tax on school supplies in Aug 2022 (https://www.michigan.gov/whitmer/news/press-releases/2022/08/16/whitmer-proposes-suspending-sales-tax-on-school-supplies); no enacted holiday found."
+  },
+  {
+   "id": "MN",
+   "name": "Minnesota",
+   "slug": "minnesota",
+   "checked_date": "2026-12-22",
+   "summary": "Minnesota. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday found). Items covered: Not applicable (no sales tax holiday found).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Minnesota Department of Revenue",
+     "source": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "source": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - statewide sales and use tax (Minnesota Sales and Use Tax Business Guide).",
+     "source": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None found.",
+     "source": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday found).",
+     "source": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "source": "https://www.revenue.state.mn.us/book/export/html/10021",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "has_sales_tax_holiday",
+     "reason": "No official page states outright that the state has no holiday; 'no' is based on the revenue agency's sales tax pages listing none."
+    }
+   ],
+   "notes": "DOR analyzed a proposed school-supplies holiday bill in 2023 (HF 2719/SF 2752, https://www.revenue.state.mn.us/sites/default/files/2023-04/hf2719sf2752-school-supplies-tax-holiday-1.pdf); not found enacted."
+  },
+  {
+   "id": "MS",
+   "name": "Mississippi",
+   "slug": "mississippi",
+   "checked_date": "2026-12-22",
+   "summary": "Mississippi. Sales tax holiday: yes - annual back-to-school sales tax holiday. 2027 dates: not confirmed. Items covered: Clothing, footwear and school supplies with a sales price of less than $100 per item.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Mississippi Department of Revenue",
+     "source": "https://www.dor.ms.gov/news/sales-tax-holiday-july-10-12",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.dor.ms.gov/news/sales-tax-holiday-july-10-12",
+     "source": "https://www.dor.ms.gov/news/sales-tax-holiday-july-10-12",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - regular retail rate of 7%.",
+     "source": "https://www.dor.ms.gov/sites/default/files/2025%20Sales%20Tax%20Holiday.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes - annual back-to-school sales tax holiday.",
+     "source": "https://www.dor.ms.gov/news/sales-tax-holiday-july-10-12",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "12:01 a.m. Friday, July 10, 2026 through midnight Sunday, July 12, 2026.",
+     "source": "https://www.dor.ms.gov/news/sales-tax-holiday-july-10-12",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Clothing, footwear and school supplies with a sales price of less than $100 per item.",
+     "source": "https://www.dor.ms.gov/news/sales-tax-holiday-july-10-12",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "Second Amendment Sales Tax Holiday, Fri Aug 28 - Sun Aug 30, 2026: firearms, ammunition, firearm safes and hunting-only supplies (archery equipment, cases, hearing protection, holsters, belts, slings); no dollar cap stated. Authority Miss. Code Ann. 27-65-111(af).",
+     "source": "https://www.dor.ms.gov/sites/default/files/news/2026%20Second%20Amendment%20Sales%20Tax%20Holiday%20Updated%205-26-2026.pdf",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "info_url": {
+     "value": "https://www.dor.ms.gov/news/sales-tax-holiday-july-10-12",
+     "source": "https://www.dor.ms.gov/news/sales-tax-holiday-july-10-12",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "holiday_2027_dates",
+     "reason": "DOR pages give only dated holidays, not the statutory rule; statute not read."
+    },
+    {
+     "field": "local_taxes_included",
+     "reason": "DOR pages do not address local taxes."
+    },
+    {
+     "field": "holiday_2027_dates",
+     "reason": "no source page was recorded for this value"
+    }
+   ],
+   "notes": "Back-to-school holiday now falls in mid-July (2025: July 11-13; 2026: July 10-12), earlier than the late-July timing of past years."
+  },
+  {
+   "id": "MO",
+   "name": "Missouri",
+   "slug": "missouri",
+   "checked_date": "2026-12-22",
+   "summary": "Missouri. Sales tax holiday: yes - Back-to-School Sales Tax Holiday (Section 144.049, RSMo). 2027 dates: Not separately announced; by statute it 'begins on the first Friday in August and continues through the following Sunday', which would be Aug 6-8, 2027 (calculated). Items covered: Clothing $100 or less per article; school supplies up to $50 per purchase; computer software $350 or less; personal computers and peripherals up to $1,500; graphing calculators up to $150.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Missouri Department of Revenue",
+     "source": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/back-to-school",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/back-to-school",
+     "source": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/back-to-school",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - statewide sales tax plus local sales taxes.",
+     "source": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/back-to-school",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes - Back-to-School Sales Tax Holiday (Section 144.049, RSMo).",
+     "source": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/back-to-school",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not separately announced; by statute it 'begins on the first Friday in August and continues through the following Sunday', which would be Aug 6-8, 2027 (calculated).",
+     "source": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/back-to-school",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Friday, Aug 7, 2026, 12:01 a.m. through Sunday, Aug 9, 2026, midnight.",
+     "source": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/back-to-school",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Clothing $100 or less per article; school supplies up to $50 per purchase; computer software $350 or less; personal computers and peripherals up to $1,500; graphing calculators up to $150.",
+     "source": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/back-to-school/consumers.html",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "Show-Me Green Sales Tax Holiday, April 19-25 each year: new ENERGY STAR certified appliances (washers, dryers, water heaters, dishwashers, ovens/ranges, AC, furnaces, refrigerators/freezers, heat pumps) up to $1,500 per appliance.",
+     "source": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/show-me-green/consumers.html",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "yes - qualifying purchases are exempt from 'all state and local sales or use taxes' during the back-to-school holiday.",
+     "source": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/back-to-school",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/back-to-school",
+     "source": "https://dor.mo.gov/taxation/business/tax-types/sales-use/holidays/back-to-school",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "Show-Me Green page refers only to state sales tax, so local taxes may still apply to that holiday. Back-to-school page no longer mentions local opt-outs."
+  },
+  {
+   "id": "MT",
+   "name": "Montana",
+   "slug": "montana",
+   "checked_date": "2026-12-22",
+   "summary": "Montana. Sales tax holiday: no (no general sales tax). 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Montana Department of Revenue",
+     "source": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "source": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "no - 'Montana does not have a general sales, use, or transaction tax.'",
+     "source": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no (no general sales tax).",
+     "source": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None (no general sales tax).",
+     "source": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no general sales tax).",
+     "source": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "source": "https://mtrevenue.gov/taxes/general-sales-tax",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "No general sales tax; the page read does not address local resort taxes, which some Montana resort communities levy."
+  },
+  {
+   "id": "NE",
+   "name": "Nebraska",
+   "slug": "nebraska",
+   "checked_date": "2026-12-22",
+   "summary": "Nebraska. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Nebraska Department of Revenue",
+     "source": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "source": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - state sales and use tax rate is 5.5%; cities may add local sales and use taxes (e.g. Omaha 1.5%).",
+     "source": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "source": "https://www.revenue.nebraska.gov/businesses/sales-and-use-tax",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on the agency pages read."
+  },
+  {
+   "id": "NV",
+   "name": "Nevada",
+   "slug": "nevada",
+   "checked_date": "2026-12-22",
+   "summary": "Nevada. Sales tax holiday: yes, but limited - a sales and use tax holiday only for active-status Nevada National Guard members who are Nevada residents and qualifying relatives in the same household (NRS 372.7282, as revised by SB 50 (2023)). No general-public holiday. 2027 dates: Not yet announced by the Department; by statute it covers Nevada Day (observed the last Friday in October) and the following Saturday and Sunday, which would be October 29-31, 2027. Items covered: Tangible personal property purchased in or delivered to Nevada; no item categories or dollar cap listed. Retailers still charge tax; the buyer requests a refund from the Department within 30 calendar days via My Nevada Tax, with receipts and affidavits. Members must first get an exemption letter through their Administrative Personnel by a statutory deadline.",
+   "steps": [
+    "Member obtains an exemption letter through Nevada National Guard Administrative Personnel before the statutory deadline.",
+    "Buy eligible items during the Nevada Day weekend; retailer charges sales tax as usual.",
+    "Within 30 calendar days, request a refund through My Nevada Tax with receipts and any required affidavits of purchase."
+   ],
+   "steps_source": "https://tax.nv.gov/?p=23420",
+   "values": {
+    "authority_name": {
+     "value": "Nevada Department of Taxation",
+     "source": "https://tax.nv.gov/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://tax.nv.gov/",
+     "source": "https://tax.nv.gov/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - statewide minimum combined rate is 6.85% (2.00% state rate + 2.60% Local School Support Tax + 0.50% and 1.75% City-County Relief Taxes); counties may add more.",
+     "source": "https://tax.nv.gov/wp-content/uploads/2024/12/Components-of-Sales-Tax.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes, but limited - a sales and use tax holiday only for active-status Nevada National Guard members who are Nevada residents and qualifying relatives in the same household (NRS 372.7282, as revised by SB 50 (2023)). No general-public holiday.",
+     "source": "https://tax.nv.gov/?p=23420",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not yet announced by the Department; by statute it covers Nevada Day (observed the last Friday in October) and the following Saturday and Sunday, which would be October 29-31, 2027.",
+     "source": "https://tax.nv.gov/?p=23420",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "October 30 through November 1, 2026 (National Guard holiday); 2025 was October 31 through November 2, 2025.",
+     "source": "https://tax.nv.gov/?p=23420",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Tangible personal property purchased in or delivered to Nevada; no item categories or dollar cap listed. Retailers still charge tax; the buyer requests a refund from the Department within 30 calendar days via My Nevada Tax, with receipts and affidavits. Members must first get an exemption letter through their Administrative Personnel by a statutory deadline.",
+     "source": "https://tax.nv.gov/?p=23420",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed beyond the National Guard holiday.",
+     "source": "https://tax.nv.gov/?p=23420",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "info_url": {
+     "value": "https://tax.nv.gov/?p=23420",
+     "source": "https://tax.nv.gov/?p=23420",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "local_taxes_included",
+     "reason": "Department FAQ refers only to a refund of 'Nevada Sales Tax' and does not say whether local components are refunded."
+    }
+   ],
+   "notes": "Nevada's only holiday is a refund-based program for National Guard members and their families, not a public tax-free weekend. 2027 dates computed from the statutory rule (last Friday in October 2027 is Oct 29), not announced."
+  },
+  {
+   "id": "NH",
+   "name": "New Hampshire",
+   "slug": "new-hampshire",
+   "checked_date": "2026-12-22",
+   "summary": "New Hampshire. Sales tax holiday: no (no general sales tax). 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "New Hampshire Department of Revenue Administration",
+     "source": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "source": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "no - 'there is no general sales tax on goods purchased in New Hampshire.'",
+     "source": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no (no general sales tax).",
+     "source": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None (no general sales tax).",
+     "source": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no general sales tax).",
+     "source": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "source": "https://revenue.nh.gov/resource-center/frequently-asked-questions/general-information",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "No general sales tax; the state does license meals, rooms and motor vehicle rental operators (separate meals and rooms tax)."
+  },
+  {
+   "id": "NJ",
+   "name": "New Jersey",
+   "slug": "new-jersey",
+   "checked_date": "2026-12-22",
+   "summary": "New Jersey. Sales tax holiday: repealed (2024) - P.L. 2024, c. 19 repealed N.J.S.A. 54:32B-8.21a; 'the annual Sales Tax Holiday will no longer occur and sellers should charge sales tax on all taxable items.'. 2027 dates: None (annual holiday repealed by P.L. 2024, c. 19). Items covered: When it ran (2022-2023): computers under $3,000, school computer supplies under $1,000, school art supplies, school instructional materials, school supplies, and sport or recreational equipment for non-business use; thresholds per item.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "New Jersey Division of Taxation",
+     "source": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+     "source": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - single statewide rate of 6.625% (effective January 1, 2018).",
+     "source": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "repealed (2024) - P.L. 2024, c. 19 repealed N.J.S.A. 54:32B-8.21a; 'the annual Sales Tax Holiday will no longer occur and sellers should charge sales tax on all taxable items.'",
+     "source": "https://www.nj.gov/njbonds/treasury/taxation/businesses/salestax/salestaxholiday.shtml",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "None (annual holiday repealed by P.L. 2024, c. 19).",
+     "source": "https://www.nj.gov/njbonds/treasury/taxation/businesses/salestax/salestaxholiday.shtml",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "None (repealed). Past holidays: August 27 to September 5, 2022, and August 26 to September 4, 2023.",
+     "source": "https://www.nj.gov/treasury/taxation/businesses/salestax/salestaxholidayfaq.shtml",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "When it ran (2022-2023): computers under $3,000, school computer supplies under $1,000, school art supplies, school instructional materials, school supplies, and sport or recreational equipment for non-business use; thresholds per item.",
+     "source": "https://www.nj.gov/treasury/taxation/businesses/salestax/salestaxholidayfaq.shtml",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://www.nj.gov/njbonds/treasury/taxation/businesses/salestax/salestaxholiday.shtml",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable; New Jersey has a single statewide sales tax rate.",
+     "source": "https://www.nj.gov/treasury/taxation/salestax.shtml",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.nj.gov/njbonds/treasury/taxation/businesses/salestax/salestaxholiday.shtml",
+     "source": "https://www.nj.gov/njbonds/treasury/taxation/businesses/salestax/salestaxholiday.shtml",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "Back-to-school holiday ran only in 2022 and 2023 before repeal in 2024."
+  },
+  {
+   "id": "NM",
+   "name": "New Mexico",
+   "slug": "new-mexico",
+   "checked_date": "2026-12-18",
+   "summary": "New Mexico. Sales tax holiday: yes (back-to-school gross receipts tax holiday, Section 7-9-95 NMSA 1978). 2027 dates: Not yet announced; the Department says the holiday begins on the last Friday in July (which would be Friday, July 30 through Sunday, Aug. 1, 2027). Items covered: Clothing and shoes under $100; desktop/laptop/tablet computers up to $1,000; computer hardware/accessories up to $500; school supplies under $30; backpacks, bookbags, maps, globes under $100; handheld calculators under $200 (per item).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "New Mexico Taxation and Revenue Department",
+     "source": "https://www.tax.newmexico.gov/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.tax.newmexico.gov/",
+     "source": "https://www.tax.newmexico.gov/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes (gross receipts tax rather than a sales tax; statewide GRT rates 5.25% to 9.44% with local add-ons)",
+     "source": "https://www.tax.newmexico.gov/wp-content/uploads/2026/07/20260724_Back-to-school-tax-free-weekend-happening-July-31-Aug.-2.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (back-to-school gross receipts tax holiday, Section 7-9-95 NMSA 1978)",
+     "source": "https://www.tax.newmexico.gov/news-alerts/tax-holiday/",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not yet announced; the Department says the holiday begins on the last Friday in July (which would be Friday, July 30 through Sunday, Aug. 1, 2027).",
+     "source": "https://www.tax.newmexico.gov/news-alerts/tax-holiday/",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "12:01 a.m. Friday, July 31, 2026 through midnight Sunday, August 2, 2026.",
+     "source": "https://www.tax.newmexico.gov/news-alerts/tax-holiday/",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Clothing and shoes under $100; desktop/laptop/tablet computers up to $1,000; computer hardware/accessories up to $500; school supplies under $30; backpacks, bookbags, maps, globes under $100; handheld calculators under $200 (per item).",
+     "source": "https://www.tax.newmexico.gov/wp-content/uploads/2026/07/20260724_Back-to-school-tax-free-weekend-happening-July-31-Aug.-2.pdf",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "local_taxes_included": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "info_url": {
+     "value": "https://www.tax.newmexico.gov/news-alerts/tax-holiday/",
+     "source": "https://www.tax.newmexico.gov/news-alerts/tax-holiday/",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "local_taxes_included",
+     "reason": "Official pages read do not state whether local option GRT is also deducted."
+    },
+    {
+     "field": "other_holidays",
+     "reason": "Could not confirm on an official page the status of New Mexico's former Small Business Saturday GRT holiday."
+    }
+   ],
+   "notes": "Retailers are not required to participate; non-participating retailers pay the tax and may pass it to customers (Department release, July 24, 2026). Holiday is a deduction from gross receipts, not a sales tax exemption."
+  },
+  {
+   "id": "NY",
+   "name": "New York",
+   "slug": "new-york",
+   "checked_date": "2026-12-22",
+   "summary": "New York. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "New York State Department of Taxation and Finance",
+     "source": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "source": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 4% state sales tax plus local sales taxes.",
+     "source": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "No holiday; instead a year-round exemption from the 4% state tax for eligible clothing and footwear under $110 per item or pair (restored April 1, 2012).",
+     "source": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no holiday). The year-round clothing exemption applies to local tax only where the locality has enacted it.",
+     "source": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "source": "https://www.tax.ny.gov/bus/st/sales_tax_clothing_exemption.htm",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on the agency pages read. New York's year-round clothing and footwear exemption (under $110) is not a holiday."
+  },
+  {
+   "id": "NC",
+   "name": "North Carolina",
+   "slug": "north-carolina",
+   "checked_date": "2026-12-22",
+   "summary": "North Carolina. Sales tax holiday: repealed (2014) - the first-weekend-in-August holiday (G.S. 105-164.13C) was repealed effective July 1, 2014, by Session Law 2013-316. 2027 dates: None (repealed effective July 1, 2014). Items covered: None (repealed).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "North Carolina Department of Revenue",
+     "source": "https://www.ncdor.gov/current-sales-and-use-tax-rates",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.ncdor.gov/current-sales-and-use-tax-rates",
+     "source": "https://www.ncdor.gov/current-sales-and-use-tax-rates",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - state general rate is 4.75%; counties add local rates (total 6.75% to 8.25%).",
+     "source": "https://www.ncdor.gov/current-sales-and-use-tax-rates",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "repealed (2014) - the first-weekend-in-August holiday (G.S. 105-164.13C) was repealed effective July 1, 2014, by Session Law 2013-316.",
+     "source": "https://www.dor.state.nc.us/taxes/sales/impnotice070914_holidayrepealed.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "None (repealed effective July 1, 2014).",
+     "source": "https://www.dor.state.nc.us/taxes/sales/impnotice070914_holidayrepealed.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "None (repealed effective July 1, 2014).",
+     "source": "https://www.dor.state.nc.us/taxes/sales/impnotice070914_holidayrepealed.pdf",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "None (repealed).",
+     "source": "https://www.dor.state.nc.us/taxes/sales/impnotice070914_holidayrepealed.pdf",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None; the November Energy Star holiday (G.S. 105-164.13D) was also repealed effective July 1, 2014, by S.L. 2013-316.",
+     "source": "https://www.ncdor.gov/important-notice-november-energy-star-sales-tax-holiday-repealed",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (repealed).",
+     "source": "https://www.dor.state.nc.us/taxes/sales/impnotice070914_holidayrepealed.pdf",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.dor.state.nc.us/taxes/sales/impnotice070914_holidayrepealed.pdf",
+     "source": "https://www.dor.state.nc.us/taxes/sales/impnotice070914_holidayrepealed.pdf",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "Both NC holidays (August back-to-school and November Energy Star) ended with repeal effective July 1, 2014."
+  },
+  {
+   "id": "ND",
+   "name": "North Dakota",
+   "slug": "north-dakota",
+   "checked_date": "2026-12-22",
+   "summary": "North Dakota. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "North Dakota Office of State Tax Commissioner",
+     "source": "https://www.tax.nd.gov/salesanduse",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.tax.nd.gov/salesanduse",
+     "source": "https://www.tax.nd.gov/salesanduse",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 'The North Dakota sales tax rate is 5% for most retail sales'; cities and counties may levy local taxes.",
+     "source": "https://www.tax.nd.gov/salesanduse",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://www.tax.nd.gov/salesanduse",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.tax.nd.gov/salesanduse",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.tax.nd.gov/salesanduse",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.tax.nd.gov/salesanduse",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://www.tax.nd.gov/salesanduse",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.tax.nd.gov/salesanduse",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.tax.nd.gov/salesanduse",
+     "source": "https://www.tax.nd.gov/salesanduse",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on the agency pages read."
+  },
+  {
+   "id": "OH",
+   "name": "Ohio",
+   "slug": "ohio",
+   "checked_date": "2026-12-18",
+   "summary": "Ohio. Sales tax holiday: yes (back-to-school holiday, R.C. 5739.02(B)(55); an expanded holiday under R.C. 5739.41 replaces it in years one is held). 2027 dates: Not yet announced. By statute the back-to-school holiday is the first Friday of August and the following Saturday and Sunday (which would be Aug. 6-8, 2027), unless an expanded holiday under R.C. 5739.41 is held instead. Items covered: Clothing $75 or less per item; school supplies $20 or less per item; school instructional materials $20 or less per item.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Ohio Department of Taxation",
+     "source": "https://tax.ohio.gov/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://tax.ohio.gov/",
+     "source": "https://tax.ohio.gov/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes",
+     "source": "https://codes.ohio.gov/ohio-revised-code/section-5739.02",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (back-to-school holiday, R.C. 5739.02(B)(55); an expanded holiday under R.C. 5739.41 replaces it in years one is held)",
+     "source": "https://codes.ohio.gov/ohio-revised-code/section-5739.02",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not yet announced. By statute the back-to-school holiday is the first Friday of August and the following Saturday and Sunday (which would be Aug. 6-8, 2027), unless an expanded holiday under R.C. 5739.41 is held instead.",
+     "source": "https://codes.ohio.gov/ohio-revised-code/section-5739.02",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Friday, Aug. 7, 2026 (midnight) through 11:59 p.m. Sunday, Aug. 9, 2026.",
+     "source": "https://education.ohio.gov/Media/Ed-Connection/June-30-2026/Save-on-school-supplies-with-the-2026-Ohio-Sales-T",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Clothing $75 or less per item; school supplies $20 or less per item; school instructional materials $20 or less per item.",
+     "source": "https://codes.ohio.gov/ohio-revised-code/section-5739.02",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "local_taxes_included": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "info_url": {
+     "value": "https://tax.ohio.gov/wps/portal/gov/tax/business/sales-and-use-tax/sales-tax-holiday",
+     "source": "https://tax.ohio.gov/wps/portal/gov/tax/business/sales-and-use-tax/sales-tax-holiday",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "local_taxes_included",
+     "reason": "Department of Taxation holiday page blocked fetching; statute section read does not address county/transit taxes."
+    },
+    {
+     "field": "other_holidays",
+     "reason": "No official page read confirming absence of other holidays; expanded holiday (R.C. 5739.41) is a substitute, not an additional holiday."
+    }
+   ],
+   "notes": "Ohio held an expanded holiday (most items up to $500) in 2024 and 2025; reporting indicates HB 186 (Dec 2025) cancelled the expanded holiday for 2026, so 2026 reverted to the 3-day back-to-school holiday. Whether 2027 will be expanded or standard is unconfirmed. info_url (Department of Taxation) was listed by education.ohio.gov but could not be fetched."
+  },
+  {
+   "id": "OK",
+   "name": "Oklahoma",
+   "slug": "oklahoma",
+   "checked_date": "2026-12-18",
+   "summary": "Oklahoma. Sales tax holiday: yes (annual clothing and footwear sales tax holiday, OAC 710:65-13-511). 2027 dates: Not yet announced; the holiday runs the first Friday through Sunday of August (which would be Aug. 6-8, 2027). Items covered: Clothing and footwear with a sales price under $100 per item. Excludes accessories, athletic/protective clothing not normally worn otherwise, and rentals.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Oklahoma Tax Commission",
+     "source": "https://oklahoma.gov/tax.html",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://oklahoma.gov/tax.html",
+     "source": "https://oklahoma.gov/tax.html",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes",
+     "source": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/infographics/SalesTaxHoliday.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (annual clothing and footwear sales tax holiday, OAC 710:65-13-511)",
+     "source": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/infographics/SalesTaxHoliday.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not yet announced; the holiday runs the first Friday through Sunday of August (which would be Aug. 6-8, 2027).",
+     "source": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/infographics/SalesTaxHoliday.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "First Friday through Sunday of August, i.e. Friday, Aug. 7 through Sunday, Aug. 9, 2026 (dates computed from the Tax Commission's rule).",
+     "source": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/infographics/SalesTaxHoliday.pdf",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Clothing and footwear with a sales price under $100 per item. Excludes accessories, athletic/protective clothing not normally worn otherwise, and rentals.",
+     "source": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/infographics/SalesTaxHoliday.pdf",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "local_taxes_included": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "info_url": {
+     "value": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/infographics/SalesTaxHoliday.pdf",
+     "source": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/infographics/SalesTaxHoliday.pdf",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "local_taxes_included",
+     "reason": "Tax Commission infographic does not say; rule text 710:65-13-511 could not be read on an official page."
+    },
+    {
+     "field": "other_holidays",
+     "reason": "No official page read confirming absence of other holidays."
+    }
+   ],
+   "notes": "2026 dates are computed from the official first-Friday-of-August rule; no Tax Commission 2026 announcement page was read (news reports say Aug. 7-9, 2026)."
+  },
+  {
+   "id": "OR",
+   "name": "Oregon",
+   "slug": "oregon",
+   "checked_date": "2026-12-22",
+   "summary": "Oregon. Sales tax holiday: no (no general sales tax). 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Oregon Department of Revenue",
+     "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "no - 'Oregon doesn't have a general sales or use/transaction tax.'",
+     "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no (no general sales tax).",
+     "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None (no general sales tax).",
+     "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no general sales tax).",
+     "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "source": "https://www.oregon.gov/dor/programs/businesses/Pages/Sales-tax.aspx",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "No general sales tax; Oregon does have a vehicle use tax on new vehicles bought outside the state."
+  },
+  {
+   "id": "PA",
+   "name": "Pennsylvania",
+   "slug": "pennsylvania",
+   "checked_date": "2026-12-22",
+   "summary": "Pennsylvania. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Pennsylvania Department of Revenue",
+     "source": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "source": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 6 percent; additional 1 percent local tax in Allegheny County and 2 percent in Philadelphia.",
+     "source": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "source": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on the agency pages read."
+  },
+  {
+   "id": "RI",
+   "name": "Rhode Island",
+   "slug": "rhode-island",
+   "checked_date": "2026-12-22",
+   "summary": "Rhode Island. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Rhode Island Division of Taxation",
+     "source": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "source": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 7% of gross receipts from taxable sales.",
+     "source": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "source": "https://tax.ri.gov/tax-sections/sales-excise/sales-use-tax",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on the agency pages read."
+  },
+  {
+   "id": "SC",
+   "name": "South Carolina",
+   "slug": "south-carolina",
+   "checked_date": "2026-12-18",
+   "summary": "South Carolina. Sales tax holiday: yes (annual back-to-school Tax Free Weekend, S.C. Code 12-36-2120(57)). 2027 dates: Not yet announced; by statute it runs from the first Friday in August through midnight the following Sunday (which would be Aug. 6-8, 2027). Items covered: No price caps: clothing and footwear, school supplies, computers/printers/software, and certain bed and bath items (sheets, pillows, towels, shower curtains). Excludes jewelry, watches, eyewear, cosmetics, wallets, furniture, rentals, layaway, business-use items.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "South Carolina Department of Revenue",
+     "source": "https://dor.sc.gov/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://dor.sc.gov/",
+     "source": "https://dor.sc.gov/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes (6% state sales and use tax)",
+     "source": "https://www.dor.sc.gov/sites/dor/files/policies/IL26-16.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (annual back-to-school Tax Free Weekend, S.C. Code 12-36-2120(57))",
+     "source": "https://www.dor.sc.gov/sites/dor/files/policies/IL26-16.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not yet announced; by statute it runs from the first Friday in August through midnight the following Sunday (which would be Aug. 6-8, 2027).",
+     "source": "https://www.dor.sc.gov/sites/dor/files/policies/IL26-16.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Friday, August 7 through Sunday, August 9, 2026.",
+     "source": "https://dor.sc.gov/news/south-carolinas-2026-tax-free-weekend-starts-friday-august-7",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "No price caps: clothing and footwear, school supplies, computers/printers/software, and certain bed and bath items (sheets, pillows, towels, shower curtains). Excludes jewelry, watches, eyewear, cosmetics, wallets, furniture, rentals, layaway, business-use items.",
+     "source": "https://www.dor.sc.gov/sites/dor/files/policies/IL26-16.pdf",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Yes; the exemption applies to the 6% state tax and to local sales and use taxes the Department collects for local jurisdictions.",
+     "source": "https://www.dor.sc.gov/sites/dor/files/policies/IL26-16.pdf",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://dor.sc.gov/communications/tax-free-weekend",
+     "source": "https://dor.sc.gov/communications/tax-free-weekend",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "other_holidays",
+     "reason": "Official pages read mention no other holiday; absence not separately confirmed."
+    }
+   ],
+   "notes": "South Carolina has no per-item price caps."
+  },
+  {
+   "id": "SD",
+   "name": "South Dakota",
+   "slug": "south-dakota",
+   "checked_date": "2026-12-22",
+   "summary": "South Dakota. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "South Dakota Department of Revenue",
+     "source": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "source": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - state sales and use tax rate is 4.2%; municipalities may add up to 2% plus a 1% municipal gross receipts tax.",
+     "source": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "source": "https://dor.sd.gov/individuals/taxes/sales-use-tax/",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on the agency pages read."
+  },
+  {
+   "id": "TN",
+   "name": "Tennessee",
+   "slug": "tennessee",
+   "checked_date": "2026-12-18",
+   "summary": "Tennessee. Sales tax holiday: yes (annual sales tax holiday since 2006: clothing, school supplies, computers). 2027 dates: Begins 12:01 a.m. Friday, July 30, 2027 and ends 11:59 p.m. Sunday, August 1, 2027. Items covered: Clothing $100 or less per item; school supplies and art supplies $100 or less per item; personal-use computers (incl. laptops and tablets) $1,500 or less. Excludes jewelry, handbags, sports/recreational equipment, separately purchased software, printer supplies.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Tennessee Department of Revenue",
+     "source": "https://www.tn.gov/revenue.html",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.tn.gov/revenue.html",
+     "source": "https://www.tn.gov/revenue.html",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes",
+     "source": "https://www.tn.gov/revenue/taxes/sales-and-use-tax/sales-tax-holiday.html",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (annual sales tax holiday since 2006: clothing, school supplies, computers)",
+     "source": "https://www.tn.gov/revenue/news/2026/7/17/tennessee-s-sales-tax-holiday-continues-two-decades-of-savings.html",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Begins 12:01 a.m. Friday, July 30, 2027 and ends 11:59 p.m. Sunday, August 1, 2027.",
+     "source": "https://www.tn.gov/revenue/taxes/sales-and-use-tax/sales-tax-holiday.html",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "12:01 a.m. Friday, July 31, 2026 through 11:59 p.m. Sunday, August 2, 2026.",
+     "source": "https://www.tn.gov/revenue/news/2026/7/17/tennessee-s-sales-tax-holiday-continues-two-decades-of-savings.html",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Clothing $100 or less per item; school supplies and art supplies $100 or less per item; personal-use computers (incl. laptops and tablets) $1,500 or less. Excludes jewelry, handbags, sports/recreational equipment, separately purchased software, printer supplies.",
+     "source": "https://www.tn.gov/revenue/taxes/sales-and-use-tax/sales-tax-holiday.html",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Department's 2026 release says qualifying computers are exempt from both state and local sales tax; it does not state the local treatment for clothing and school supplies explicitly.",
+     "source": "https://www.tn.gov/revenue/news/2026/7/17/tennessee-s-sales-tax-holiday-continues-two-decades-of-savings.html",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.tn.gov/revenue/taxes/sales-and-use-tax/sales-tax-holiday.html",
+     "source": "https://www.tn.gov/revenue/taxes/sales-and-use-tax/sales-tax-holiday.html",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "other_holidays",
+     "reason": "Official holiday pages mention no other holiday; not separately confirmed."
+    },
+    {
+     "field": "local_taxes_included",
+     "reason": "Official pages read state local waiver explicitly only for computers."
+    }
+   ],
+   "notes": "Tennessee has already posted 2027 dates (July 30 - Aug 1, 2027) on its official holiday page."
+  },
+  {
+   "id": "TX",
+   "name": "Texas",
+   "slug": "texas",
+   "checked_date": "2026-12-18",
+   "summary": "Texas. Sales tax holiday: yes (back-to-school holiday, plus Energy Star, water-efficient and emergency preparation supplies holidays). 2027 dates: Back-to-school: begins Friday, Aug. 6, 2027 and goes through midnight Sunday, Aug. 8, 2027. Items covered: Most clothing and footwear under $100 per item; student backpacks under $100; specified school supplies under $100. Delivery/shipping charges count toward the price cap.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Texas Comptroller of Public Accounts",
+     "source": "https://comptroller.texas.gov/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://comptroller.texas.gov/",
+     "source": "https://comptroller.texas.gov/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes",
+     "source": "https://comptroller.texas.gov/taxes/publications/98-490/?src=link",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (back-to-school holiday, plus Energy Star, water-efficient and emergency preparation supplies holidays)",
+     "source": "https://comptroller.texas.gov/taxes/publications/98-490/?src=link",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Back-to-school: begins Friday, Aug. 6, 2027 and goes through midnight Sunday, Aug. 8, 2027.",
+     "source": "https://comptroller.texas.gov/taxes/publications/98-490/?src=link",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Back-to-school: Friday, Aug. 7 through midnight Sunday, Aug. 9, 2026.",
+     "source": "https://comptroller.texas.gov/about/media-center/news/20260804-texas-comptroller-don-huffines-announces-1425-million-in-expected-savings-during-texas-sales-tax-holiday-aug-7-9-1785850980791",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Most clothing and footwear under $100 per item; student backpacks under $100; specified school supplies under $100. Delivery/shipping charges count toward the price cap.",
+     "source": "https://comptroller.texas.gov/taxes/publications/98-490/?src=link",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "Emergency preparation supplies: Apr. 25-27, 2026 (batteries, fuel containers, flashlights under $75; hurricane shutters, emergency ladders under $300; portable generators under $3,000). Energy Star and water-efficient products: May 23-25, 2026 (Energy Star A/Cs up to $6,000, refrigerators up to $2,000; WaterSense products and residential water-saving lawn items, no cap).",
+     "source": "https://comptroller.texas.gov/about/media-center/news/20260519-sales-tax-holidays-for-water-efficient-and-energy-starr-products-set-for-may-23-25-1779119182554",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Yes; the Comptroller describes savings in 'state and local sales taxes' for the holidays.",
+     "source": "https://comptroller.texas.gov/about/media-center/news/20260804-texas-comptroller-don-huffines-announces-1425-million-in-expected-savings-during-texas-sales-tax-holiday-aug-7-9-1785850980791",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://comptroller.texas.gov/taxes/publications/98-490/?src=link",
+     "source": "https://comptroller.texas.gov/taxes/publications/98-490/?src=link",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "Emergency-supplies holiday details are from https://comptroller.texas.gov/about/media-center/news/20260416-texans-expected-to-save-more-than-2-million-during-sales-tax-holiday-for-emergency-supplies-april-25-27-1776290703978 . 2027 dates for the emergency and Energy Star/water-efficient holidays not yet read on an official page."
+  },
+  {
+   "id": "UT",
+   "name": "Utah",
+   "slug": "utah",
+   "checked_date": "2026-12-22",
+   "summary": "Utah. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Utah State Tax Commission",
+     "source": "https://tax.utah.gov/sales/rates",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://tax.utah.gov/sales/rates",
+     "source": "https://tax.utah.gov/sales/rates",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - state sales and use tax rate is 4.70% (plus 0.15% state Medicaid expansion component); lowest combined rate 6.35%.",
+     "source": "https://tax.utah.gov/sales/rates",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://tax.utah.gov/sales/rates",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.utah.gov/sales/rates",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.utah.gov/sales/rates",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.utah.gov/sales/rates",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://tax.utah.gov/sales/rates",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.utah.gov/sales/rates",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://tax.utah.gov/sales/rates",
+     "source": "https://tax.utah.gov/sales/rates",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on the agency pages read."
+  },
+  {
+   "id": "VT",
+   "name": "Vermont",
+   "slug": "vermont",
+   "checked_date": "2026-12-22",
+   "summary": "Vermont. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Vermont Department of Taxes",
+     "source": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "source": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 'The sales tax rate is 6%'; some towns add a Local Option Tax.",
+     "source": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "source": "https://tax.vermont.gov/business/sales-and-use-tax",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on the agency pages read."
+  },
+  {
+   "id": "VA",
+   "name": "Virginia",
+   "slug": "virginia",
+   "checked_date": "2026-12-18",
+   "summary": "Virginia. Sales tax holiday: yes (combined 3-day holiday for school supplies, clothing, hurricane/emergency items and Energy Star/WaterSense products, Va. Code 58.1-639.1, effective until July 1, 2030). 2027 dates: Not yet announced; by statute it begins on the first Friday in August and ends at 11:59 p.m. the following Sunday (which would be Aug. 6-8, 2027). Items covered: School supplies $20 or less; clothing and footwear $100 or less; portable generators $1,000 or less; gas chainsaws $350 or less; chainsaw accessories and other hurricane preparedness items $60 or less; Energy Star/WaterSense products $2,500 or less for noncommercial use (per item).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Virginia Department of Taxation",
+     "source": "https://www.tax.virginia.gov/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.tax.virginia.gov/",
+     "source": "https://www.tax.virginia.gov/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes",
+     "source": "https://law.lis.virginia.gov/vacode/58.1-639.1/",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (combined 3-day holiday for school supplies, clothing, hurricane/emergency items and Energy Star/WaterSense products, Va. Code 58.1-639.1, effective until July 1, 2030)",
+     "source": "https://law.lis.virginia.gov/vacode/58.1-639.1/",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not yet announced; by statute it begins on the first Friday in August and ends at 11:59 p.m. the following Sunday (which would be Aug. 6-8, 2027).",
+     "source": "https://law.lis.virginia.gov/vacode/58.1-639.1/",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "August 7-9, 2026 (12:01 a.m. Friday through 11:59 p.m. Sunday).",
+     "source": "https://tax.virginia.gov/virginia-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "School supplies $20 or less; clothing and footwear $100 or less; portable generators $1,000 or less; gas chainsaws $350 or less; chainsaw accessories and other hurricane preparedness items $60 or less; Energy Star/WaterSense products $2,500 or less for noncommercial use (per item).",
+     "source": "https://tax.virginia.gov/virginia-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None separate; hurricane/emergency preparedness and Energy Star/WaterSense items are included in the same August holiday weekend.",
+     "source": "https://tax.virginia.gov/virginia-sales-tax-holiday",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Yes; the statute exempts both state tax and local taxes levied under 58.1-605 and 58.1-606.",
+     "source": "https://law.lis.virginia.gov/vacode/58.1-639.1/",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://tax.virginia.gov/virginia-sales-tax-holiday",
+     "source": "https://tax.virginia.gov/virginia-sales-tax-holiday",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "Statute section is marked 'Effective until July 1, 2030', so the holiday is scheduled to sunset after the 2029 holiday unless extended. Whether regional add-on taxes (e.g. Northern Virginia, Hampton Roads) are also exempt was not separately confirmed."
+  },
+  {
+   "id": "WA",
+   "name": "Washington",
+   "slug": "washington",
+   "checked_date": "2026-12-22",
+   "summary": "Washington. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Washington State Department of Revenue",
+     "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 'The state tax rate is 6.5%'; local rates vary by city/county.",
+     "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "source": "https://dor.wa.gov/taxes-rates/retail-sales-tax",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on the agency pages read."
+  },
+  {
+   "id": "WV",
+   "name": "West Virginia",
+   "slug": "west-virginia",
+   "checked_date": "2026-12-18",
+   "summary": "West Virginia. Sales tax holiday: yes (annual back-to-school sales tax holiday). 2027 dates: Not yet announced; by law it begins the Friday before the first Sunday in August and ends the following Monday (which would be Friday, July 30 through Monday, Aug. 2, 2027). Items covered: Clothing $125 or less; laptop and tablet computers $500 or less; school supplies $50 or less; school instructional material $20 or less; sports equipment $150 or less (per item). Business purchases excluded.",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "West Virginia Tax Division",
+     "source": "https://tax.wv.gov/",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://tax.wv.gov/",
+     "source": "https://tax.wv.gov/",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes",
+     "source": "https://tax.wv.gov/Business/Pages/SalesTaxHoliday.aspx",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "yes (annual back-to-school sales tax holiday)",
+     "source": "https://tax.wv.gov/Business/Pages/SalesTaxHoliday.aspx",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not yet announced; by law it begins the Friday before the first Sunday in August and ends the following Monday (which would be Friday, July 30 through Monday, Aug. 2, 2027).",
+     "source": "https://tax.wv.gov/Business/Pages/SalesTaxHoliday.aspx",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "12:00 a.m. Friday, July 31 through 11:59 p.m. Monday, August 3, 2026.",
+     "source": "https://tax.wv.gov/Business/Pages/SalesTaxHoliday.aspx",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Clothing $125 or less; laptop and tablet computers $500 or less; school supplies $50 or less; school instructional material $20 or less; sports equipment $150 or less (per item). Business purchases excluded.",
+     "source": "https://tax.wv.gov/Business/Pages/SalesTaxHoliday.aspx",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": null,
+     "source": null,
+     "status": "not_confirmed"
+    },
+    "local_taxes_included": {
+     "value": "The Tax Division says the holiday also applies to local sales and use tax rates.",
+     "source": "https://tax.wv.gov/Business/Pages/SalesTaxHoliday.aspx",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://tax.wv.gov/Business/Pages/SalesTaxHoliday.aspx",
+     "source": "https://tax.wv.gov/Business/Pages/SalesTaxHoliday.aspx",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [
+    {
+     "field": "other_holidays",
+     "reason": "Official Q&A mentions no other holiday; absence not separately confirmed."
+    }
+   ],
+   "notes": "West Virginia's holiday is four days (Friday through Monday). 2027 dates computed from the rule stated on the official page."
+  },
+  {
+   "id": "WI",
+   "name": "Wisconsin",
+   "slug": "wisconsin",
+   "checked_date": "2026-12-22",
+   "summary": "Wisconsin. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Wisconsin Department of Revenue",
+     "source": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "source": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 5% state sales and use tax; counties may add 0.5% (Milwaukee County 0.9%, City of Milwaukee 2%).",
+     "source": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "source": "https://www.revenue.wi.gov/DOR%20Publications/pb201.pdf",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on the agency pages read. Source is Publication 201 (10/26)."
+  },
+  {
+   "id": "WY",
+   "name": "Wyoming",
+   "slug": "wyoming",
+   "checked_date": "2026-12-22",
+   "summary": "Wyoming. Sales tax holiday: no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked. 2027 dates: Not applicable (no sales tax holiday). Items covered: Not applicable (no sales tax holiday).",
+   "steps": [],
+   "steps_source": null,
+   "values": {
+    "authority_name": {
+     "value": "Wyoming Department of Revenue",
+     "source": "https://revenue.wyo.gov/divisions/excise-tax",
+     "status": "confirmed"
+    },
+    "authority_url": {
+     "value": "https://revenue.wyo.gov/divisions/excise-tax",
+     "source": "https://revenue.wyo.gov/divisions/excise-tax",
+     "status": "confirmed"
+    },
+    "has_state_sales_tax": {
+     "value": "yes - 'State wide sales tax is 4%'; voter-approved local/optional taxes may be added.",
+     "source": "https://revenue.wyo.gov/divisions/excise-tax",
+     "status": "confirmed"
+    },
+    "has_sales_tax_holiday": {
+     "value": "no - no statewide sales tax holiday found on the revenue agency's sales tax pages checked.",
+     "source": "https://revenue.wyo.gov/divisions/excise-tax",
+     "status": "confirmed"
+    },
+    "holiday_2027_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://revenue.wyo.gov/divisions/excise-tax",
+     "status": "confirmed"
+    },
+    "holiday_2026_dates": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://revenue.wyo.gov/divisions/excise-tax",
+     "status": "confirmed"
+    },
+    "items_covered": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://revenue.wyo.gov/divisions/excise-tax",
+     "status": "confirmed"
+    },
+    "other_holidays": {
+     "value": "None listed.",
+     "source": "https://revenue.wyo.gov/divisions/excise-tax",
+     "status": "confirmed"
+    },
+    "local_taxes_included": {
+     "value": "Not applicable (no sales tax holiday).",
+     "source": "https://revenue.wyo.gov/divisions/excise-tax",
+     "status": "confirmed"
+    },
+    "info_url": {
+     "value": "https://revenue.wyo.gov/divisions/excise-tax",
+     "source": "https://revenue.wyo.gov/divisions/excise-tax",
+     "status": "confirmed"
+    }
+   },
+   "unconfirmed": [],
+   "notes": "'No holiday' is based on the absence of one on the agency pages read."
+  }
+ ],
+ "national": null
+}

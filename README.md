@@ -33,6 +33,7 @@ Nurse Licensure Compact status, licensure by endorsement steps, fees, temporary 
 - `nurse-license-transfer.json`: full records with sources, steps, labels and unconfirmed fields, plus national rules (Nursys verification fee, federal military spouse license portability under 50 U.S.C. 4025a, compact membership count).
 - `llc-fees-deadlines.csv` and `llc-fees-deadlines.json`: LLC filing fees and annual deadlines for all 50 states and DC (formation fee, annual report fee and due date, state LLC or franchise tax, publication, registered agent, late penalties), each value with its official source. Pages: https://datastock.dev/llc-fees-deadlines/
 - `new-resident-vehicle-license.csv` and `.json`: what a new resident must do with their driver's license and car in each of the 50 states and DC (deadlines, tests, fees, inspections, tax on a car already owned), each value with its official source. Pages: https://datastock.dev/new-resident-vehicle-license/
+- `sales-tax-holidays.csv` and `.json`: sales tax holidays for each of the 50 states and DC (2026 and 2027 dates, items and price caps, other holidays, local taxes), each value with its official source. Pages: https://datastock.dev/sales-tax-holidays/
 - `catalog.json`: the Datastock catalog in the DCAT-US format data.gov uses.
 
 Human-readable pages, one per state: https://datastock.dev/nurse-license-transfer/

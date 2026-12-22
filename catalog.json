@@ -113,6 +113,42 @@
      "mediaType": "application/json"
     }
    ]
+  },
+  {
+   "@type": "dcat:Dataset",
+   "identifier": "https://datastock.dev/sales-tax-holidays/",
+   "title": "Sales tax holidays by state: dates, items and price caps",
+   "description": "Which US states hold sales tax holidays (tax-free weekends) and when, for all 50 states and DC: whether the state has a statewide sales tax, whether it has a holiday or repealed one, 2027 dates or how the dates are set, 2026 dates, covered items and price caps, other holidays such as ENERGY STAR or Second Amendment weekends, and whether local taxes are waived too. Every value links to the state revenue agency or statute page it came from, with the date it was checked.",
+   "keyword": [
+    "sales tax holiday 2027",
+    "tax-free weekend by state",
+    "back to school tax free weekend",
+    "states with sales tax holidays",
+    "tax free weekend dates",
+    "sales tax holiday items covered"
+   ],
+   "modified": "2026-12-22",
+   "accrualPeriodicity": "R/P6M",
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Datastock"
+   },
+   "accessLevel": "public",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "spatial": "United States",
+   "landingPage": "https://datastock.dev/sales-tax-holidays/",
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://datastock.dev/sales-tax-holidays/data.csv",
+     "mediaType": "text/csv"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://datastock.dev/sales-tax-holidays/data.json",
+     "mediaType": "application/json"
+    }
+   ]
   }
  ]
 }
