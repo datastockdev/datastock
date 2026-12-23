@@ -1,0 +1,380 @@
+{
+ "description": "Index of Datastock shelves for tools and the Datastock MCP server.",
+ "version": "2026-12-22",
+ "shelves": [
+  {
+   "slug": "llc-fees-deadlines",
+   "title": "LLC filing fees and annual deadlines by state",
+   "description": "What it costs to form and keep a domestic limited liability company (LLC) in each US state and DC: the formation filing fee, annual or biennial report fee and due date, state LLC or franchise taxes, newspaper publication rules, registered agent rules, name reservation fee, late penalties and processing times. Every value links to the secretary of state, business filing office or state tax agency page it came from, with the date it was checked.",
+   "last_checked": "2026-12-18",
+   "next_check_due": "2027-06-18",
+   "data": "https://datastock.dev/llc-fees-deadlines/data.json",
+   "changes": "https://datastock.dev/llc-fees-deadlines/changes.json",
+   "fields": [
+    {
+     "key": "authority_name",
+     "label": "Filing office"
+    },
+    {
+     "key": "formation_fee",
+     "label": "Formation filing fee"
+    },
+    {
+     "key": "annual_report_fee",
+     "label": "Annual report fee"
+    },
+    {
+     "key": "annual_report_due",
+     "label": "Annual report due"
+    },
+    {
+     "key": "franchise_or_privilege_tax",
+     "label": "State LLC or franchise tax"
+    },
+    {
+     "key": "publication_requirement",
+     "label": "Newspaper publication"
+    },
+    {
+     "key": "registered_agent",
+     "label": "Registered agent"
+    },
+    {
+     "key": "name_reservation_fee",
+     "label": "Name reservation fee"
+    },
+    {
+     "key": "late_penalty",
+     "label": "Late penalty"
+    },
+    {
+     "key": "processing_time",
+     "label": "Processing time"
+    },
+    {
+     "key": "filing_url",
+     "label": "Online filing page"
+    },
+    {
+     "key": "fee_schedule_url",
+     "label": "Fee schedule"
+    },
+    {
+     "key": "authority_url",
+     "label": "Filing office website"
+    }
+   ]
+  },
+  {
+   "slug": "new-resident-vehicle-license",
+   "title": "New resident rules: driver's license and car registration by state",
+   "description": "What someone moving to a new US state must do with their driver's license and their car, for all 50 states and DC: the deadline to get a new license, which tests are waived for a valid out-of-state license, license fee, the deadline to title and register the car, title and registration fees, safety, emissions or VIN inspections, and whether new residents owe sales or use tax on a car they already own. Every value links to the state DMV, revenue agency or statute page it came from, with the date it was checked.",
+   "last_checked": "2026-12-21",
+   "next_check_due": "2027-12-21",
+   "data": "https://datastock.dev/new-resident-vehicle-license/data.json",
+   "changes": "https://datastock.dev/new-resident-vehicle-license/changes.json",
+   "fields": [
+    {
+     "key": "authority_name",
+     "label": "Motor vehicle agency"
+    },
+    {
+     "key": "license_deadline",
+     "label": "Deadline for a new driver's license"
+    },
+    {
+     "key": "license_tests_required",
+     "label": "Tests for a valid out-of-state license"
+    },
+    {
+     "key": "license_fee",
+     "label": "Driver's license fee"
+    },
+    {
+     "key": "registration_deadline",
+     "label": "Deadline to title and register the car"
+    },
+    {
+     "key": "title_fee",
+     "label": "Title fee"
+    },
+    {
+     "key": "registration_fee",
+     "label": "Registration fee"
+    },
+    {
+     "key": "inspection_required",
+     "label": "Inspection or VIN check"
+    },
+    {
+     "key": "sales_or_use_tax_on_new_residents",
+     "label": "Sales or use tax on a car you already own"
+    },
+    {
+     "key": "real_id_note",
+     "label": "Documents and REAL ID"
+    },
+    {
+     "key": "license_url",
+     "label": "New-resident license page"
+    },
+    {
+     "key": "vehicle_url",
+     "label": "Out-of-state vehicle page"
+    },
+    {
+     "key": "authority_url",
+     "label": "Agency website"
+    }
+   ]
+  },
+  {
+   "slug": "nurse-license-transfer",
+   "title": "Moving a nursing license to another state",
+   "description": "Rules for a registered nurse (RN) or practical/vocational nurse (LPN/LVN) licensed in one US state who needs to practice in another: Nurse Licensure Compact status, licensure by endorsement steps, fees, temporary licenses, background checks, processing times, continuing education and military spouse provisions, for all 50 states and DC. Every value links to the state board of nursing page it came from, with the date it was checked.",
+   "last_checked": "2026-12-18",
+   "next_check_due": "2027-03-18",
+   "data": "https://datastock.dev/nurse-license-transfer/data.json",
+   "changes": "https://datastock.dev/nurse-license-transfer/changes.json",
+   "fields": [
+    {
+     "key": "board_name",
+     "label": "Licensing board"
+    },
+    {
+     "key": "nlc_status_label",
+     "label": "Nurse Licensure Compact status"
+    },
+    {
+     "key": "nlc_note",
+     "label": "Compact details"
+    },
+    {
+     "key": "rn_endorsement_fee",
+     "label": "RN endorsement fee"
+    },
+    {
+     "key": "lpn_endorsement_fee",
+     "label": "LPN/LVN endorsement fee"
+    },
+    {
+     "key": "fee_notes",
+     "label": "Other fees"
+    },
+    {
+     "key": "temporary_license",
+     "label": "Temporary license or permit"
+    },
+    {
+     "key": "fingerprint_background_check",
+     "label": "Fingerprints and background check"
+    },
+    {
+     "key": "processing_time",
+     "label": "Processing time"
+    },
+    {
+     "key": "rn_ce_requirement",
+     "label": "RN continuing education"
+    },
+    {
+     "key": "renewal_cycle",
+     "label": "Renewal cycle"
+    },
+    {
+     "key": "military_spouse_provisions",
+     "label": "Military spouse provisions"
+    },
+    {
+     "key": "license_verification",
+     "label": "License verification"
+    },
+    {
+     "key": "endorsement_application_url",
+     "label": "How to apply (board page)"
+    },
+    {
+     "key": "contact_url",
+     "label": "Board contact page"
+    },
+    {
+     "key": "board_url",
+     "label": "Board website"
+    }
+   ]
+  },
+  {
+   "slug": "sales-tax-holidays",
+   "title": "Sales tax holidays by state: dates, items and price caps",
+   "description": "Which US states hold sales tax holidays (tax-free weekends) and when, for all 50 states and DC: whether the state has a statewide sales tax, whether it has a holiday or repealed one, 2027 dates or how the dates are set, 2026 dates, covered items and price caps, other holidays such as ENERGY STAR or Second Amendment weekends, and whether local taxes are waived too. Every value links to the state revenue agency or statute page it came from, with the date it was checked.",
+   "last_checked": "2026-12-22",
+   "next_check_due": "2027-06-22",
+   "data": "https://datastock.dev/sales-tax-holidays/data.json",
+   "changes": "https://datastock.dev/sales-tax-holidays/changes.json",
+   "fields": [
+    {
+     "key": "authority_name",
+     "label": "Tax agency"
+    },
+    {
+     "key": "has_state_sales_tax",
+     "label": "Statewide sales tax"
+    },
+    {
+     "key": "has_sales_tax_holiday",
+     "label": "Sales tax holiday"
+    },
+    {
+     "key": "holiday_2027_dates",
+     "label": "2027 dates"
+    },
+    {
+     "key": "holiday_2026_dates",
+     "label": "2026 dates"
+    },
+    {
+     "key": "items_covered",
+     "label": "Items covered and price caps"
+    },
+    {
+     "key": "other_holidays",
+     "label": "Other tax holidays"
+    },
+    {
+     "key": "local_taxes_included",
+     "label": "Local taxes waived too"
+    },
+    {
+     "key": "info_url",
+     "label": "Official holiday page"
+    },
+    {
+     "key": "authority_url",
+     "label": "Agency website"
+    }
+   ]
+  },
+  {
+   "slug": "state-minimum-wage",
+   "title": "Minimum wage by state: 2026 rates and January 1, 2027 changes",
+   "description": "The minimum wage in every US state and DC: the hourly rate in effect in December 2026, the rate on January 1, 2027 and any other scheduled 2027 change, the tipped cash wage and tip credit, youth and training wages, how the rate is set or indexed, whether cities and counties can set higher local minimums, and who is covered. Every value links to the state labor department, statute or official rate notice it came from, with the date it was checked.",
+   "last_checked": "2026-12-23",
+   "next_check_due": "2027-06-23",
+   "data": "https://datastock.dev/state-minimum-wage/data.json",
+   "changes": "https://datastock.dev/state-minimum-wage/changes.json",
+   "fields": [
+    {
+     "key": "authority_name",
+     "label": "Labor agency"
+    },
+    {
+     "key": "current_rate",
+     "label": "Minimum wage now (Dec 2026)"
+    },
+    {
+     "key": "rate_jan_2027",
+     "label": "Rate on Jan 1, 2027"
+    },
+    {
+     "key": "other_2027_changes",
+     "label": "Other 2027 changes"
+    },
+    {
+     "key": "tipped_cash_wage",
+     "label": "Tipped cash wage and tip credit"
+    },
+    {
+     "key": "youth_training_wage",
+     "label": "Youth or training wage"
+    },
+    {
+     "key": "how_rate_is_set",
+     "label": "How the rate is set"
+    },
+    {
+     "key": "local_minimum_wages",
+     "label": "Local minimum wages"
+    },
+    {
+     "key": "coverage_notes",
+     "label": "Coverage notes"
+    },
+    {
+     "key": "info_url",
+     "label": "Official minimum wage page"
+    },
+    {
+     "key": "authority_url",
+     "label": "Agency website"
+    }
+   ]
+  },
+  {
+   "slug": "teacher-license-transfer",
+   "title": "Moving a teaching license to another state",
+   "description": "What a licensed K-12 teacher from one US state needs to teach in another, for all 50 states and DC: Interstate Teacher Mobility Compact status, the out-of-state pathway, required tests and experience exemptions, application fee, fingerprint background check, temporary or provisional certificates, processing time, renewal and military spouse provisions. Every value links to the state education department or educator licensing board page it came from, with the date it was checked.",
+   "last_checked": "2026-12-22",
+   "next_check_due": "2027-12-22",
+   "data": "https://datastock.dev/teacher-license-transfer/data.json",
+   "changes": "https://datastock.dev/teacher-license-transfer/changes.json",
+   "fields": [
+    {
+     "key": "authority_name",
+     "label": "Licensing agency"
+    },
+    {
+     "key": "compact_status",
+     "label": "Interstate Teacher Mobility Compact"
+    },
+    {
+     "key": "pathway_summary",
+     "label": "Out-of-state pathway"
+    },
+    {
+     "key": "testing_required",
+     "label": "Tests required"
+    },
+    {
+     "key": "experience_exemption",
+     "label": "Experience exemption"
+    },
+    {
+     "key": "application_fee",
+     "label": "Application fee"
+    },
+    {
+     "key": "fingerprint_background_check",
+     "label": "Fingerprints and background check"
+    },
+    {
+     "key": "temporary_certificate",
+     "label": "Temporary or provisional certificate"
+    },
+    {
+     "key": "processing_time",
+     "label": "Processing time"
+    },
+    {
+     "key": "renewal",
+     "label": "Renewal"
+    },
+    {
+     "key": "military_spouse_provisions",
+     "label": "Military spouse provisions"
+    },
+    {
+     "key": "application_url",
+     "label": "How to apply"
+    },
+    {
+     "key": "contact_url",
+     "label": "Contact page"
+    },
+    {
+     "key": "authority_url",
+     "label": "Agency website"
+    }
+   ]
+  }
+ ]
+}

@@ -152,6 +152,42 @@
   },
   {
    "@type": "dcat:Dataset",
+   "identifier": "https://datastock.dev/state-minimum-wage/",
+   "title": "Minimum wage by state: 2026 rates and January 1, 2027 changes",
+   "description": "The minimum wage in every US state and DC: the hourly rate in effect in December 2026, the rate on January 1, 2027 and any other scheduled 2027 change, the tipped cash wage and tip credit, youth and training wages, how the rate is set or indexed, whether cities and counties can set higher local minimums, and who is covered. Every value links to the state labor department, statute or official rate notice it came from, with the date it was checked.",
+   "keyword": [
+    "minimum wage by state 2027",
+    "state minimum wage increase January 1 2027",
+    "tipped minimum wage by state",
+    "minimum wage 2026 by state",
+    "states raising minimum wage 2027",
+    "local minimum wage"
+   ],
+   "modified": "2026-12-23",
+   "accrualPeriodicity": "R/P6M",
+   "publisher": {
+    "@type": "org:Organization",
+    "name": "Datastock"
+   },
+   "accessLevel": "public",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "spatial": "United States",
+   "landingPage": "https://datastock.dev/state-minimum-wage/",
+   "distribution": [
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://datastock.dev/state-minimum-wage/data.csv",
+     "mediaType": "text/csv"
+    },
+    {
+     "@type": "dcat:Distribution",
+     "downloadURL": "https://datastock.dev/state-minimum-wage/data.json",
+     "mediaType": "application/json"
+    }
+   ]
+  },
+  {
+   "@type": "dcat:Dataset",
    "identifier": "https://datastock.dev/teacher-license-transfer/",
    "title": "Moving a teaching license to another state",
    "description": "What a licensed K-12 teacher from one US state needs to teach in another, for all 50 states and DC: Interstate Teacher Mobility Compact status, the out-of-state pathway, required tests and experience exemptions, application fee, fingerprint background check, temporary or provisional certificates, processing time, renewal and military spouse provisions. Every value links to the state education department or educator licensing board page it came from, with the date it was checked.",

@@ -35,6 +35,10 @@ Nurse Licensure Compact status, licensure by endorsement steps, fees, temporary 
 - `new-resident-vehicle-license.csv` and `.json`: what a new resident must do with their driver's license and car in each of the 50 states and DC (deadlines, tests, fees, inspections, tax on a car already owned), each value with its official source. Pages: https://datastock.dev/new-resident-vehicle-license/
 - `sales-tax-holidays.csv` and `.json`: sales tax holidays for each of the 50 states and DC (2026 and 2027 dates, items and price caps, other holidays, local taxes), each value with its official source. Pages: https://datastock.dev/sales-tax-holidays/
 - `teacher-license-transfer.csv` and `.json`: what a licensed K-12 teacher needs to teach in each of the 50 states and DC (compact status, pathway, tests, fees, background checks, temporary certificates, military spouse provisions), each value with its official source. Pages: https://datastock.dev/teacher-license-transfer/
+- `state-minimum-wage.csv` and `.json`: the minimum wage in each of the 50 states and DC (December 2026 rate, January 1, 2027 rate, other 2027 changes, tipped and youth wages, how the rate is set, local minimum wages), each value with its official source. Pages: https://datastock.dev/state-minimum-wage/
+- `changes.json`: every value that changed at a recheck, with old value, new value, date and source. Page: https://datastock.dev/changes/
+- `shelves.json`: index of every shelf and its fields.
+- `mcp/`: the Datastock MCP server (endpoint https://mcp.datastock.dev/mcp, listed in the official MCP Registry as dev.datastock/datastock).
 - `catalog.json`: the Datastock catalog in the DCAT-US format data.gov uses.
 
 Human-readable pages, one per state: https://datastock.dev/nurse-license-transfer/

@@ -1,0 +1,30 @@
+{
+ "description": "Every value that changed on any Datastock shelf since that shelf's first check: old value, new value, the date the change was found, and the official source.",
+ "baselines": {
+  "llc-fees-deadlines": {
+   "date": "2026-12-18",
+   "values": 663
+  },
+  "new-resident-vehicle-license": {
+   "date": "2026-12-21",
+   "values": 663
+  },
+  "nurse-license-transfer": {
+   "date": "2026-12-18",
+   "values": 816
+  },
+  "sales-tax-holidays": {
+   "date": "2026-12-22",
+   "values": 510
+  },
+  "state-minimum-wage": {
+   "date": "2026-12-23",
+   "values": 561
+  },
+  "teacher-license-transfer": {
+   "date": "2026-12-22",
+   "values": 714
+  }
+ },
+ "changes": []
+}
